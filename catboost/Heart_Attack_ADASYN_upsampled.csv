@@ -1,0 +1,1984 @@
+age,sex,Chest pain type,trestbps,cholesterol,fasting blood sugar,resting ecg,max heart rate,exercise angina,oldpeak,ST slope,target
+70,male,asymptomatic,130,322,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,109,0,2.4,flat,1
+67,female,non-anginal,115,564,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,160,0,1.6,flat,1
+57,male,atypical,124,261,0,normal,141,0,0.3,upsloping,1
+64,male,asymptomatic,128,263,0,normal,105,1,0.2,flat,1
+74,female,atypical,120,269,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,121,1,0.2,upsloping,1
+65,male,asymptomatic,120,177,0,normal,140,0,0.4,upsloping,1
+56,male,non-anginal,130,256,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,142,1,0.6,flat,1
+59,male,asymptomatic,110,239,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,142,1,1.2,flat,1
+60,male,asymptomatic,140,293,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,170,0,1.2,flat,1
+63,female,asymptomatic,150,407,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,154,0,4.0,flat,1
+59,male,asymptomatic,135,234,0,normal,161,0,0.5,flat,1
+53,male,asymptomatic,142,226,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,111,1,0.0,upsloping,1
+44,male,non-anginal,140,235,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,180,0,0.0,upsloping,1
+61,male,typical,134,234,0,normal,145,0,2.6,flat,1
+57,female,asymptomatic,128,303,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,159,0,0.0,upsloping,1
+71,female,asymptomatic,112,149,0,normal,125,0,1.6,flat,1
+46,male,asymptomatic,140,311,0,normal,120,1,1.8,flat,1
+53,male,asymptomatic,140,203,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,155,1,3.1,downsloping,1
+64,male,typical,110,211,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,144,1,1.8,flat,1
+40,male,typical,140,199,0,normal,178,1,1.4,upsloping,1
+67,male,asymptomatic,120,229,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,129,1,2.6,flat,1
+48,male,atypical,130,245,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,180,0,0.2,flat,1
+43,male,asymptomatic,115,303,0,normal,181,0,1.2,flat,1
+47,male,asymptomatic,112,204,0,normal,143,0,0.1,upsloping,1
+54,female,atypical,132,288,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,159,1,0.0,upsloping,1
+48,female,non-anginal,130,275,0,normal,139,0,0.2,upsloping,1
+46,female,asymptomatic,138,243,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,152,1,0.0,flat,1
+51,female,non-anginal,120,295,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,157,0,0.6,upsloping,1
+58,male,non-anginal,112,230,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,165,0,2.5,flat,1
+71,female,non-anginal,110,265,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,130,0,0.0,upsloping,1
+57,male,non-anginal,128,229,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,150,0,0.4,flat,1
+66,male,asymptomatic,160,228,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,138,0,2.3,upsloping,1
+37,female,non-anginal,120,215,0,normal,170,0,0.0,upsloping,1
+59,male,asymptomatic,170,326,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,140,1,3.4,downsloping,1
+50,male,asymptomatic,144,200,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,126,1,0.9,flat,1
+48,male,asymptomatic,130,256,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,150,1,0.0,upsloping,1
+61,male,asymptomatic,140,207,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,138,1,1.9,upsloping,1
+59,male,typical,160,273,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,125,0,0.0,upsloping,1
+42,male,non-anginal,130,180,0,normal,150,0,0.0,upsloping,1
+48,male,asymptomatic,122,222,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,186,0,0.0,upsloping,1
+40,male,asymptomatic,152,223,0,normal,181,0,0.0,upsloping,1
+62,female,asymptomatic,124,209,0,normal,163,0,0.0,upsloping,1
+44,male,non-anginal,130,233,0,normal,179,1,0.4,upsloping,1
+46,male,atypical,101,197,1,normal,156,0,0.0,upsloping,1
+59,male,non-anginal,126,218,1,normal,134,0,2.2,flat,1
+58,male,non-anginal,140,211,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,165,0,0.0,upsloping,1
+49,male,non-anginal,118,149,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,126,0,0.8,upsloping,1
+44,male,asymptomatic,110,197,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,177,0,0.0,upsloping,1
+66,male,atypical,160,246,0,normal,120,1,0.0,flat,1
+65,female,asymptomatic,150,225,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,114,0,1.0,flat,1
+42,male,asymptomatic,136,315,0,normal,125,1,1.8,flat,1
+52,male,atypical,128,205,1,normal,184,0,0.0,upsloping,1
+65,female,non-anginal,140,417,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,157,0,0.8,upsloping,1
+63,female,atypical,140,195,0,normal,179,0,0.0,upsloping,1
+45,female,atypical,130,234,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,175,0,0.6,flat,1
+41,female,atypical,105,198,0,normal,168,0,0.0,upsloping,1
+61,male,asymptomatic,138,166,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,125,1,3.6,flat,1
+60,female,non-anginal,120,178,1,normal,96,0,0.0,upsloping,1
+59,female,asymptomatic,174,249,0,normal,143,1,0.0,flat,1
+62,male,atypical,120,281,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,103,0,1.4,flat,1
+57,male,non-anginal,150,126,1,normal,173,0,0.2,upsloping,1
+51,female,asymptomatic,130,305,0,normal,142,1,1.2,flat,1
+44,male,non-anginal,120,226,0,normal,169,0,0.0,upsloping,1
+60,female,typical,150,240,0,normal,171,0,0.9,upsloping,1
+63,male,typical,145,233,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,150,0,2.3,downsloping,1
+57,male,asymptomatic,150,276,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,112,1,0.6,flat,1
+51,male,asymptomatic,140,261,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,186,1,0.0,upsloping,1
+58,female,atypical,136,319,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,152,0,0.0,upsloping,1
+44,female,non-anginal,118,242,0,normal,149,0,0.3,flat,1
+47,male,non-anginal,108,243,0,normal,152,0,0.0,upsloping,1
+61,male,asymptomatic,120,260,0,normal,140,1,3.6,flat,1
+57,female,asymptomatic,120,354,0,normal,163,1,0.6,upsloping,1
+70,male,atypical,156,245,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,143,0,0.0,upsloping,1
+76,female,non-anginal,140,197,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),116,0,1.1,flat,1
+67,female,asymptomatic,106,223,0,normal,142,0,0.3,upsloping,1
+45,male,asymptomatic,142,309,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,147,1,0.0,flat,1
+45,male,asymptomatic,104,208,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,148,1,3.0,flat,1
+39,female,non-anginal,94,199,0,normal,179,0,0.0,upsloping,1
+42,female,non-anginal,120,209,0,normal,173,0,0.0,flat,1
+56,male,atypical,120,236,0,normal,178,0,0.8,upsloping,1
+58,male,asymptomatic,146,218,0,normal,105,0,2.0,flat,1
+35,male,asymptomatic,120,198,0,normal,130,1,1.6,flat,1
+58,male,asymptomatic,150,270,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,111,1,0.8,upsloping,1
+41,male,non-anginal,130,214,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,168,0,2.0,flat,1
+57,male,asymptomatic,110,201,0,normal,126,1,1.5,flat,1
+42,male,typical,148,244,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,178,0,0.8,upsloping,1
+62,male,atypical,128,208,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,140,0,0.0,upsloping,1
+59,male,typical,178,270,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,145,0,4.2,downsloping,1
+41,female,atypical,126,306,0,normal,163,0,0.0,upsloping,1
+50,male,asymptomatic,150,243,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,128,0,2.6,flat,1
+59,male,atypical,140,221,0,normal,164,1,0.0,upsloping,1
+61,female,asymptomatic,130,330,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,169,0,0.0,upsloping,1
+54,male,asymptomatic,124,266,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,109,1,2.2,flat,1
+54,male,asymptomatic,110,206,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,108,1,0.0,flat,1
+52,male,asymptomatic,125,212,0,normal,168,0,1.0,upsloping,1
+47,male,asymptomatic,110,275,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,118,1,1.0,flat,1
+66,male,asymptomatic,120,302,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,151,0,0.4,flat,1
+58,male,asymptomatic,100,234,0,normal,156,0,0.1,upsloping,1
+64,female,non-anginal,140,313,0,normal,133,0,0.2,upsloping,1
+50,female,atypical,120,244,0,normal,162,0,1.1,upsloping,1
+44,female,non-anginal,108,141,0,normal,175,0,0.6,flat,1
+67,male,asymptomatic,120,237,0,normal,71,0,1.0,flat,1
+49,female,asymptomatic,130,269,0,normal,163,0,0.0,upsloping,1
+57,male,asymptomatic,165,289,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,124,0,1.0,flat,1
+63,male,asymptomatic,130,254,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,147,0,1.4,flat,1
+48,male,asymptomatic,124,274,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,166,0,0.5,flat,1
+51,male,non-anginal,100,222,0,normal,143,1,1.2,flat,1
+60,female,asymptomatic,150,258,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,157,0,2.6,flat,1
+59,male,asymptomatic,140,177,0,normal,162,1,0.0,upsloping,1
+45,female,atypical,112,160,0,normal,138,0,0.0,flat,1
+55,female,asymptomatic,180,327,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),117,1,3.4,flat,1
+41,male,atypical,110,235,0,normal,153,0,0.0,upsloping,1
+60,female,asymptomatic,158,305,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,161,0,0.0,upsloping,1
+54,female,non-anginal,135,304,1,normal,170,0,0.0,upsloping,1
+42,male,atypical,120,295,0,normal,162,0,0.0,upsloping,1
+49,female,atypical,134,271,0,normal,162,0,0.0,flat,1
+46,male,asymptomatic,120,249,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,144,0,0.8,upsloping,1
+56,female,asymptomatic,200,288,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,133,1,4.0,downsloping,1
+66,female,typical,150,226,0,normal,114,0,2.6,downsloping,1
+56,male,asymptomatic,130,283,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,103,1,1.6,downsloping,1
+49,male,non-anginal,120,188,0,normal,139,0,2.0,flat,1
+54,male,asymptomatic,122,286,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,116,1,3.2,flat,1
+57,male,asymptomatic,152,274,0,normal,88,1,1.2,flat,1
+65,female,non-anginal,160,360,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,151,0,0.8,upsloping,1
+54,male,non-anginal,125,273,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,152,0,0.5,downsloping,1
+54,female,non-anginal,160,201,0,normal,163,0,0.0,upsloping,1
+62,male,asymptomatic,120,267,0,normal,99,1,1.8,flat,1
+52,female,non-anginal,136,196,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,169,0,0.1,flat,1
+52,male,atypical,134,201,0,normal,158,0,0.8,upsloping,1
+60,male,asymptomatic,117,230,1,normal,160,1,1.4,upsloping,1
+63,female,asymptomatic,108,269,0,normal,169,1,1.8,flat,1
+66,male,asymptomatic,112,212,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,132,1,0.1,upsloping,1
+42,male,asymptomatic,140,226,0,normal,178,0,0.0,upsloping,1
+64,male,asymptomatic,120,246,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,96,1,2.2,downsloping,1
+54,male,non-anginal,150,232,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,165,0,1.6,upsloping,1
+46,female,non-anginal,142,177,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,160,1,1.4,downsloping,1
+67,female,non-anginal,152,277,0,normal,172,0,0.0,upsloping,1
+56,male,asymptomatic,125,249,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,144,1,1.2,flat,1
+34,female,atypical,118,210,0,normal,192,0,0.7,upsloping,1
+57,male,asymptomatic,132,207,0,normal,168,1,0.0,upsloping,1
+64,male,asymptomatic,145,212,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,132,0,2.0,flat,1
+59,male,asymptomatic,138,271,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,182,0,0.0,upsloping,1
+50,male,non-anginal,140,233,0,normal,163,0,0.6,flat,1
+51,male,typical,125,213,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,125,1,1.4,upsloping,1
+54,male,atypical,192,283,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,195,0,0.0,upsloping,1
+53,male,asymptomatic,123,282,0,normal,95,1,2.0,flat,1
+52,male,asymptomatic,112,230,0,normal,160,0,0.0,upsloping,1
+40,male,asymptomatic,110,167,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,114,1,2.0,flat,1
+58,male,non-anginal,132,224,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,173,0,3.2,upsloping,1
+41,female,non-anginal,112,268,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,172,1,0.0,upsloping,1
+41,male,non-anginal,112,250,0,normal,179,0,0.0,upsloping,1
+50,female,non-anginal,120,219,0,normal,158,0,1.6,flat,1
+54,female,non-anginal,108,267,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,167,0,0.0,upsloping,1
+64,female,asymptomatic,130,303,0,normal,122,0,2.0,flat,1
+51,female,non-anginal,130,256,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,149,0,0.5,upsloping,1
+46,female,atypical,105,204,0,normal,172,0,0.0,upsloping,1
+55,male,asymptomatic,140,217,0,normal,111,1,5.6,downsloping,1
+45,male,atypical,128,308,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,170,0,0.0,upsloping,1
+56,male,typical,120,193,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,162,0,1.9,flat,1
+66,female,asymptomatic,178,228,1,normal,165,1,1.0,flat,1
+38,male,typical,120,231,0,normal,182,1,3.8,flat,1
+62,female,asymptomatic,150,244,0,normal,154,1,1.4,flat,1
+55,male,atypical,130,262,0,normal,155,0,0.0,upsloping,1
+58,male,asymptomatic,128,259,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,130,1,3.0,flat,1
+43,male,asymptomatic,110,211,0,normal,161,0,0.0,upsloping,1
+64,female,asymptomatic,180,325,0,normal,154,1,0.0,upsloping,1
+50,female,asymptomatic,110,254,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,159,0,0.0,upsloping,1
+53,male,non-anginal,130,197,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,152,0,1.2,downsloping,1
+45,female,asymptomatic,138,236,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,152,1,0.2,flat,1
+65,male,typical,138,282,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,174,0,1.4,flat,1
+69,male,typical,160,234,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,131,0,0.1,flat,1
+69,male,non-anginal,140,254,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,146,0,2.0,flat,1
+67,male,asymptomatic,100,299,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,125,1,0.9,flat,1
+68,female,non-anginal,120,211,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,115,0,1.5,flat,1
+34,male,typical,118,182,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,174,0,0.0,upsloping,1
+62,female,asymptomatic,138,294,1,normal,106,0,1.9,flat,1
+51,male,asymptomatic,140,298,0,normal,122,1,4.2,flat,1
+46,male,non-anginal,150,231,0,normal,147,0,3.6,flat,1
+67,male,asymptomatic,125,254,1,normal,163,0,0.2,flat,1
+50,male,non-anginal,129,196,0,normal,163,0,0.0,upsloping,1
+42,male,non-anginal,120,240,1,normal,194,0,0.8,downsloping,1
+56,female,asymptomatic,134,409,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,150,1,1.9,flat,1
+41,male,asymptomatic,110,172,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,158,0,0.0,upsloping,1
+42,female,asymptomatic,102,265,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,122,0,0.6,flat,1
+53,male,non-anginal,130,246,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,173,0,0.0,upsloping,1
+43,male,non-anginal,130,315,0,normal,162,0,1.9,upsloping,1
+56,male,asymptomatic,132,184,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,105,1,2.1,flat,1
+52,male,asymptomatic,108,233,1,normal,147,0,0.1,upsloping,1
+62,female,asymptomatic,140,394,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,157,0,1.2,flat,1
+70,male,non-anginal,160,269,0,normal,112,1,2.9,flat,1
+54,male,asymptomatic,140,239,0,normal,160,0,1.2,upsloping,1
+70,male,asymptomatic,145,174,0,normal,125,1,2.6,downsloping,1
+54,male,atypical,108,309,0,normal,156,0,0.0,upsloping,1
+35,male,asymptomatic,126,282,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,156,1,0.0,upsloping,1
+48,male,non-anginal,124,255,1,normal,175,0,0.0,upsloping,1
+55,female,atypical,135,250,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,161,0,1.4,flat,1
+58,female,asymptomatic,100,248,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,122,0,1.0,flat,1
+54,female,non-anginal,110,214,0,normal,158,0,1.6,flat,1
+69,female,typical,140,239,0,normal,151,0,1.8,upsloping,1
+77,male,asymptomatic,125,304,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,162,1,0.0,upsloping,1
+68,male,non-anginal,118,277,0,normal,151,0,1.0,upsloping,1
+58,male,asymptomatic,125,300,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,171,0,0.0,upsloping,1
+60,male,asymptomatic,125,258,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,141,1,2.8,flat,1
+51,male,asymptomatic,140,299,0,normal,173,1,1.6,upsloping,1
+55,male,asymptomatic,160,289,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,145,1,0.8,flat,1
+52,male,typical,152,298,1,normal,178,0,1.2,flat,1
+60,female,non-anginal,102,318,0,normal,160,0,0.0,upsloping,1
+58,male,non-anginal,105,240,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,154,1,0.6,flat,1
+64,male,non-anginal,125,309,0,normal,131,1,1.8,flat,1
+37,male,non-anginal,130,250,0,normal,187,0,3.5,downsloping,1
+59,male,typical,170,288,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,159,0,0.2,flat,1
+51,male,non-anginal,125,245,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,166,0,2.4,flat,1
+43,female,non-anginal,122,213,0,normal,165,0,0.2,flat,1
+58,male,asymptomatic,128,216,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,131,1,2.2,flat,1
+29,male,atypical,130,204,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,202,0,0.0,upsloping,1
+41,female,atypical,130,204,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,172,0,1.4,upsloping,1
+63,female,non-anginal,135,252,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,172,0,0.0,upsloping,1
+51,male,non-anginal,94,227,0,normal,154,1,0.0,upsloping,1
+54,male,non-anginal,120,258,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,147,0,0.4,flat,1
+44,male,atypical,120,220,0,normal,170,0,0.0,upsloping,1
+54,male,asymptomatic,110,239,0,normal,126,1,2.8,flat,1
+65,male,asymptomatic,135,254,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,127,0,2.8,flat,1
+57,male,non-anginal,150,168,0,normal,174,0,1.6,upsloping,1
+63,male,asymptomatic,130,330,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,132,1,1.8,upsloping,1
+35,female,asymptomatic,138,183,0,normal,182,0,1.4,upsloping,1
+41,male,atypical,135,203,0,normal,132,0,0.0,flat,1
+62,female,non-anginal,130,263,0,normal,97,0,1.2,flat,1
+43,female,asymptomatic,132,341,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,136,1,3.0,flat,1
+58,female,typical,150,283,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,162,0,1.0,upsloping,1
+52,male,typical,118,186,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,190,0,0.0,flat,1
+61,female,asymptomatic,145,307,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,146,1,1.0,flat,1
+39,male,asymptomatic,118,219,0,normal,140,0,1.2,flat,1
+45,male,asymptomatic,115,260,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,185,0,0.0,upsloping,1
+52,male,asymptomatic,128,255,0,normal,161,1,0.0,upsloping,1
+62,male,non-anginal,130,231,0,normal,146,0,1.8,flat,1
+62,female,asymptomatic,160,164,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,145,0,6.2,downsloping,1
+53,female,asymptomatic,138,234,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,160,0,0.0,upsloping,1
+43,male,asymptomatic,120,177,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,120,1,2.5,flat,1
+47,male,non-anginal,138,257,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,156,0,0.0,upsloping,1
+52,male,atypical,120,325,0,normal,172,0,0.2,upsloping,1
+68,male,non-anginal,180,274,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,150,1,1.6,flat,1
+39,male,non-anginal,140,321,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,182,0,0.0,upsloping,1
+53,female,asymptomatic,130,264,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,143,0,0.4,flat,1
+62,female,asymptomatic,140,268,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,160,0,3.6,downsloping,1
+51,female,non-anginal,140,308,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,142,0,1.5,upsloping,1
+60,male,asymptomatic,130,253,0,normal,144,1,1.4,upsloping,1
+65,male,asymptomatic,110,248,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,158,0,0.6,upsloping,1
+65,female,non-anginal,155,269,0,normal,148,0,0.8,upsloping,1
+60,male,non-anginal,140,185,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,155,0,3.0,flat,1
+60,male,asymptomatic,145,282,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,142,1,2.8,flat,1
+54,male,asymptomatic,120,188,0,normal,113,0,1.4,flat,1
+44,male,atypical,130,219,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,188,0,0.0,upsloping,1
+44,male,asymptomatic,112,290,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,153,0,0.0,upsloping,1
+51,male,non-anginal,110,175,0,normal,123,0,0.6,upsloping,1
+59,male,non-anginal,150,212,1,normal,157,0,1.6,upsloping,1
+71,female,atypical,160,302,0,normal,162,0,0.4,upsloping,1
+61,male,non-anginal,150,243,1,normal,137,1,1.0,flat,1
+55,male,asymptomatic,132,353,0,normal,132,1,1.2,flat,1
+64,male,non-anginal,140,335,0,normal,158,0,0.0,upsloping,1
+43,male,asymptomatic,150,247,0,normal,171,0,1.5,upsloping,1
+58,female,non-anginal,120,340,0,normal,172,0,0.0,upsloping,1
+60,male,asymptomatic,130,206,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,132,1,2.4,flat,1
+58,male,atypical,120,284,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,160,0,1.8,flat,1
+49,male,atypical,130,266,0,normal,171,0,0.6,upsloping,1
+48,male,atypical,110,229,0,normal,168,0,1.0,downsloping,1
+52,male,non-anginal,172,199,1,normal,162,0,0.5,upsloping,1
+44,male,atypical,120,263,0,normal,173,0,0.0,upsloping,1
+56,female,atypical,140,294,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,153,0,1.3,flat,1
+57,male,asymptomatic,140,192,0,normal,148,0,0.4,flat,1
+67,male,asymptomatic,160,286,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,108,1,1.5,flat,1
+63,male,0,145,233,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,150,0,2.3,flat,0
+67,male,non-anginal,160,286,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,108,1,1.5,upsloping,1
+67,male,non-anginal,120,229,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,129,1,2.6,upsloping,1
+37,male,atypical,130,250,0,normal,187,0,3.5,flat,0
+41,female,typical,130,204,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,172,0,1.4,0,0
+56,male,typical,120,236,0,normal,178,0,0.8,0,0
+62,female,non-anginal,140,268,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,160,0,3.6,flat,1
+57,female,non-anginal,120,354,0,normal,163,1,0.6,0,0
+63,male,non-anginal,130,254,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,147,0,1.4,upsloping,1
+53,male,non-anginal,140,203,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,155,1,3.1,flat,1
+57,male,non-anginal,140,192,0,normal,148,0,0.4,upsloping,0
+56,female,typical,140,294,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,153,0,1.3,upsloping,0
+56,male,atypical,130,256,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,142,1,0.6,upsloping,1
+44,male,typical,120,263,0,normal,173,0,0.0,0,0
+52,male,atypical,172,199,1,normal,162,0,0.5,0,0
+57,male,atypical,150,168,0,normal,174,0,1.6,0,0
+48,male,typical,110,229,0,normal,168,0,1.0,flat,1
+54,male,non-anginal,140,239,0,normal,160,0,1.2,0,0
+48,female,atypical,130,275,0,normal,139,0,0.2,0,0
+49,male,typical,130,266,0,normal,171,0,0.6,0,0
+64,male,0,110,211,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,144,1,1.8,upsloping,0
+58,female,0,150,283,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,162,0,1.0,0,0
+58,male,typical,120,284,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,160,0,1.8,upsloping,1
+58,male,atypical,132,224,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,173,0,3.2,0,1
+60,male,non-anginal,130,206,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,132,1,2.4,upsloping,1
+50,female,atypical,120,219,0,normal,158,0,1.6,upsloping,0
+58,female,atypical,120,340,0,normal,172,0,0.0,0,0
+66,female,0,150,226,0,normal,114,0,2.6,flat,0
+43,male,non-anginal,150,247,0,normal,171,0,1.5,0,0
+40,male,non-anginal,110,167,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,114,1,2.0,upsloping,1
+69,female,0,140,239,0,normal,151,0,1.8,0,0
+60,male,non-anginal,117,230,1,normal,160,1,1.4,0,1
+64,male,atypical,140,335,0,normal,158,0,0.0,0,1
+59,male,non-anginal,135,234,0,normal,161,0,0.5,upsloping,0
+44,male,atypical,130,233,0,normal,179,1,0.4,0,0
+42,male,non-anginal,140,226,0,normal,178,0,0.0,0,0
+43,male,non-anginal,120,177,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,120,1,2.5,upsloping,1
+57,male,non-anginal,150,276,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,112,1,0.6,upsloping,1
+55,male,non-anginal,132,353,0,normal,132,1,1.2,upsloping,1
+61,male,atypical,150,243,1,normal,137,1,1.0,upsloping,0
+65,female,non-anginal,150,225,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,114,0,1.0,upsloping,1
+40,male,0,140,199,0,normal,178,1,1.4,0,0
+71,female,typical,160,302,0,normal,162,0,0.4,0,0
+59,male,atypical,150,212,1,normal,157,0,1.6,0,0
+61,female,non-anginal,130,330,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,169,0,0.0,0,1
+58,male,atypical,112,230,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,165,0,2.5,upsloping,1
+51,male,atypical,110,175,0,normal,123,0,0.6,0,0
+50,male,non-anginal,150,243,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,128,0,2.6,upsloping,1
+65,female,atypical,140,417,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,157,0,0.8,0,0
+53,male,atypical,130,197,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,152,0,1.2,flat,0
+41,female,typical,105,198,0,normal,168,0,0.0,0,0
+65,male,non-anginal,120,177,0,normal,140,0,0.4,0,0
+44,male,non-anginal,112,290,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,153,0,0.0,0,1
+44,male,typical,130,219,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,188,0,0.0,0,0
+60,male,non-anginal,130,253,0,normal,144,1,1.4,0,1
+54,male,non-anginal,124,266,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,109,1,2.2,upsloping,1
+50,male,atypical,140,233,0,normal,163,0,0.6,upsloping,1
+41,male,non-anginal,110,172,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,158,0,0.0,0,1
+54,male,atypical,125,273,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,152,0,0.5,flat,0
+51,male,0,125,213,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,125,1,1.4,0,0
+51,female,non-anginal,130,305,0,normal,142,1,1.2,upsloping,1
+46,female,atypical,142,177,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,160,1,1.4,flat,0
+58,male,non-anginal,128,216,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,131,1,2.2,upsloping,1
+54,female,atypical,135,304,1,normal,170,0,0.0,0,0
+54,male,non-anginal,120,188,0,normal,113,0,1.4,upsloping,1
+60,male,non-anginal,145,282,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,142,1,2.8,upsloping,1
+60,male,atypical,140,185,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,155,0,3.0,upsloping,1
+54,male,atypical,150,232,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,165,0,1.6,0,0
+59,male,non-anginal,170,326,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,140,1,3.4,flat,1
+46,male,atypical,150,231,0,normal,147,0,3.6,upsloping,1
+65,female,atypical,155,269,0,normal,148,0,0.8,0,0
+67,male,non-anginal,125,254,1,normal,163,0,0.2,upsloping,1
+62,male,non-anginal,120,267,0,normal,99,1,1.8,upsloping,1
+65,male,non-anginal,110,248,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,158,0,0.6,0,1
+44,male,non-anginal,110,197,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,177,0,0.0,0,1
+65,female,atypical,160,360,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,151,0,0.8,0,0
+60,male,non-anginal,125,258,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,141,1,2.8,upsloping,1
+51,female,atypical,140,308,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,142,0,1.5,0,0
+48,male,typical,130,245,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,180,0,0.2,upsloping,0
+58,male,non-anginal,150,270,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,111,1,0.8,0,1
+45,male,non-anginal,104,208,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,148,1,3.0,upsloping,0
+53,female,non-anginal,130,264,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,143,0,0.4,upsloping,0
+39,male,atypical,140,321,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,182,0,0.0,0,0
+68,male,atypical,180,274,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,150,1,1.6,upsloping,1
+52,male,typical,120,325,0,normal,172,0,0.2,0,0
+44,male,atypical,140,235,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,180,0,0.0,0,0
+47,male,atypical,138,257,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,156,0,0.0,0,0
+53,female,atypical,128,216,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,115,0,0.0,0,0
+53,female,non-anginal,138,234,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,160,0,0.0,0,0
+51,female,atypical,130,256,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,149,0,0.5,0,0
+66,male,non-anginal,120,302,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,151,0,0.4,upsloping,0
+62,female,non-anginal,160,164,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,145,0,6.2,flat,1
+62,male,atypical,130,231,0,normal,146,0,1.8,upsloping,0
+44,female,atypical,108,141,0,normal,175,0,0.6,upsloping,0
+63,female,atypical,135,252,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,172,0,0.0,0,0
+52,male,non-anginal,128,255,0,normal,161,1,0.0,0,1
+59,male,non-anginal,110,239,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,142,1,1.2,upsloping,1
+60,female,non-anginal,150,258,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,157,0,2.6,upsloping,1
+52,male,typical,134,201,0,normal,158,0,0.8,0,0
+48,male,non-anginal,122,222,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,186,0,0.0,0,0
+45,male,non-anginal,115,260,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,185,0,0.0,0,0
+34,male,0,118,182,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,174,0,0.0,0,0
+57,female,non-anginal,128,303,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,159,0,0.0,0,0
+71,female,atypical,110,265,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,130,0,0.0,0,0
+49,male,atypical,120,188,0,normal,139,0,2.0,upsloping,1
+54,male,typical,108,309,0,normal,156,0,0.0,0,0
+59,male,non-anginal,140,177,0,normal,162,1,0.0,0,1
+57,male,atypical,128,229,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,150,0,0.4,upsloping,1
+61,male,non-anginal,120,260,0,normal,140,1,3.6,upsloping,1
+39,male,non-anginal,118,219,0,normal,140,0,1.2,upsloping,1
+61,female,non-anginal,145,307,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,146,1,1.0,upsloping,1
+56,male,non-anginal,125,249,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,144,1,1.2,upsloping,1
+52,male,0,118,186,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,190,0,0.0,upsloping,0
+43,female,non-anginal,132,341,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,136,1,3.0,upsloping,1
+62,female,atypical,130,263,0,normal,97,0,1.2,upsloping,1
+41,male,typical,135,203,0,normal,132,0,0.0,upsloping,0
+58,male,atypical,140,211,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,165,0,0.0,0,0
+35,female,non-anginal,138,183,0,normal,182,0,1.4,0,0
+63,male,non-anginal,130,330,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,132,1,1.8,0,1
+65,male,non-anginal,135,254,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,127,0,2.8,upsloping,1
+48,male,non-anginal,130,256,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,150,1,0.0,0,1
+63,female,non-anginal,150,407,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,154,0,4.0,upsloping,1
+51,male,atypical,100,222,0,normal,143,1,1.2,upsloping,0
+55,male,non-anginal,140,217,0,normal,111,1,5.6,flat,1
+65,male,0,138,282,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,174,0,1.4,upsloping,1
+45,female,typical,130,234,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,175,0,0.6,upsloping,0
+56,female,non-anginal,200,288,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,133,1,4.0,flat,1
+54,male,non-anginal,110,239,0,normal,126,1,2.8,upsloping,1
+44,male,typical,120,220,0,normal,170,0,0.0,0,0
+62,female,non-anginal,124,209,0,normal,163,0,0.0,0,0
+54,male,atypical,120,258,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,147,0,0.4,upsloping,0
+51,male,atypical,94,227,0,normal,154,1,0.0,0,0
+29,male,typical,130,204,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,202,0,0.0,0,0
+51,male,non-anginal,140,261,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,186,1,0.0,0,0
+43,female,atypical,122,213,0,normal,165,0,0.2,upsloping,0
+55,female,typical,135,250,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,161,0,1.4,upsloping,0
+70,male,non-anginal,145,174,0,normal,125,1,2.6,flat,1
+62,male,typical,120,281,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,103,0,1.4,upsloping,1
+35,male,non-anginal,120,198,0,normal,130,1,1.6,upsloping,1
+51,male,atypical,125,245,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,166,0,2.4,upsloping,0
+59,male,typical,140,221,0,normal,164,1,0.0,0,0
+59,male,0,170,288,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,159,0,0.2,upsloping,1
+52,male,typical,128,205,1,normal,184,0,0.0,0,0
+64,male,atypical,125,309,0,normal,131,1,1.8,upsloping,1
+58,male,atypical,105,240,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,154,1,0.6,upsloping,0
+47,male,atypical,108,243,0,normal,152,0,0.0,0,1
+57,male,non-anginal,165,289,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,124,0,1.0,upsloping,1
+41,male,atypical,112,250,0,normal,179,0,0.0,0,0
+45,male,typical,128,308,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,170,0,0.0,0,0
+60,female,atypical,102,318,0,normal,160,0,0.0,0,0
+52,male,0,152,298,1,normal,178,0,1.2,upsloping,0
+42,female,non-anginal,102,265,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,122,0,0.6,upsloping,0
+67,female,atypical,115,564,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,160,0,1.6,upsloping,0
+55,male,non-anginal,160,289,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,145,1,0.8,upsloping,1
+64,male,non-anginal,120,246,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,96,1,2.2,flat,1
+70,male,non-anginal,130,322,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,109,0,2.4,upsloping,1
+51,male,non-anginal,140,299,0,normal,173,1,1.6,0,1
+58,male,non-anginal,125,300,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,171,0,0.0,0,1
+60,male,non-anginal,140,293,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,170,0,1.2,upsloping,1
+68,male,atypical,118,277,0,normal,151,0,1.0,0,0
+46,male,typical,101,197,1,normal,156,0,0.0,0,0
+77,male,non-anginal,125,304,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,162,1,0.0,0,1
+54,female,atypical,110,214,0,normal,158,0,1.6,upsloping,0
+58,female,non-anginal,100,248,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,122,0,1.0,upsloping,0
+48,male,atypical,124,255,1,normal,175,0,0.0,0,0
+57,male,non-anginal,132,207,0,normal,168,1,0.0,0,0
+52,male,atypical,138,223,0,normal,169,0,0.0,0,0
+54,female,typical,132,288,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,159,1,0.0,0,0
+35,male,non-anginal,126,282,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,156,1,0.0,0,1
+45,female,typical,112,160,0,normal,138,0,0.0,upsloping,0
+70,male,atypical,160,269,0,normal,112,1,2.9,upsloping,1
+53,male,non-anginal,142,226,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,111,1,0.0,0,0
+59,female,non-anginal,174,249,0,normal,143,1,0.0,upsloping,1
+62,female,non-anginal,140,394,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,157,0,1.2,upsloping,0
+64,male,non-anginal,145,212,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,132,0,2.0,upsloping,1
+57,male,non-anginal,152,274,0,normal,88,1,1.2,upsloping,1
+52,male,non-anginal,108,233,1,normal,147,0,0.1,0,0
+56,male,non-anginal,132,184,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,105,1,2.1,upsloping,1
+43,male,atypical,130,315,0,normal,162,0,1.9,0,0
+53,male,atypical,130,246,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,173,0,0.0,0,0
+48,male,non-anginal,124,274,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,166,0,0.5,upsloping,1
+56,female,non-anginal,134,409,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,150,1,1.9,upsloping,1
+42,male,0,148,244,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,178,0,0.8,0,0
+59,male,0,178,270,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,145,0,4.2,flat,0
+60,female,non-anginal,158,305,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,161,0,0.0,0,1
+63,female,typical,140,195,0,normal,179,0,0.0,0,0
+42,male,atypical,120,240,1,normal,194,0,0.8,flat,0
+66,male,typical,160,246,0,normal,120,1,0.0,upsloping,1
+54,male,typical,192,283,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,195,0,0.0,0,1
+69,male,atypical,140,254,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,146,0,2.0,upsloping,1
+50,male,atypical,129,196,0,normal,163,0,0.0,0,0
+51,male,non-anginal,140,298,0,normal,122,1,4.2,upsloping,1
+43,male,non-anginal,132,247,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,143,1,0.1,upsloping,1
+62,female,non-anginal,138,294,1,normal,106,0,1.9,upsloping,1
+68,female,atypical,120,211,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,115,0,1.5,upsloping,0
+67,male,non-anginal,100,299,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,125,1,0.9,upsloping,1
+69,male,0,160,234,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,131,0,0.1,upsloping,0
+45,female,non-anginal,138,236,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,152,1,0.2,upsloping,0
+50,female,typical,120,244,0,normal,162,0,1.1,0,0
+59,male,0,160,273,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,125,0,0.0,0,1
+50,female,non-anginal,110,254,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,159,0,0.0,0,0
+64,female,non-anginal,180,325,0,normal,154,1,0.0,0,0
+57,male,atypical,150,126,1,normal,173,0,0.2,0,0
+64,female,atypical,140,313,0,normal,133,0,0.2,0,0
+43,male,non-anginal,110,211,0,normal,161,0,0.0,0,0
+45,male,non-anginal,142,309,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,147,1,0.0,upsloping,1
+58,male,non-anginal,128,259,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,130,1,3.0,upsloping,1
+50,male,non-anginal,144,200,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,126,1,0.9,upsloping,1
+55,male,typical,130,262,0,normal,155,0,0.0,0,0
+62,female,non-anginal,150,244,0,normal,154,1,1.4,upsloping,1
+37,female,atypical,120,215,0,normal,170,0,0.0,0,0
+38,male,0,120,231,0,normal,182,1,3.8,upsloping,1
+41,male,atypical,130,214,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,168,0,2.0,upsloping,0
+66,female,non-anginal,178,228,1,normal,165,1,1.0,upsloping,1
+52,male,non-anginal,112,230,0,normal,160,0,0.0,0,1
+56,male,0,120,193,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,162,0,1.9,upsloping,0
+46,female,typical,105,204,0,normal,172,0,0.0,0,0
+46,female,non-anginal,138,243,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,152,1,0.0,upsloping,0
+64,female,non-anginal,130,303,0,normal,122,0,2.0,upsloping,0
+59,male,non-anginal,138,271,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,182,0,0.0,0,0
+41,female,atypical,112,268,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,172,1,0.0,0,0
+54,female,atypical,108,267,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,167,0,0.0,0,0
+39,female,atypical,94,199,0,normal,179,0,0.0,0,0
+53,male,non-anginal,123,282,0,normal,95,1,2.0,upsloping,1
+63,female,non-anginal,108,269,0,normal,169,1,1.8,upsloping,1
+34,female,typical,118,210,0,normal,192,0,0.7,0,0
+47,male,non-anginal,112,204,0,normal,143,0,0.1,0,0
+67,female,atypical,152,277,0,normal,172,0,0.0,0,0
+54,male,non-anginal,110,206,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,108,1,0.0,upsloping,1
+66,male,non-anginal,112,212,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,132,1,0.1,0,1
+52,female,atypical,136,196,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,169,0,0.1,upsloping,0
+55,female,non-anginal,180,327,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),117,1,3.4,upsloping,1
+49,male,atypical,118,149,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,126,0,0.8,0,1
+74,female,typical,120,269,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,121,1,0.2,0,0
+54,female,atypical,160,201,0,normal,163,0,0.0,0,0
+54,male,non-anginal,122,286,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,116,1,3.2,upsloping,1
+56,male,non-anginal,130,283,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,103,1,1.6,flat,1
+46,male,non-anginal,120,249,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,144,0,0.8,0,1
+49,female,typical,134,271,0,normal,162,0,0.0,upsloping,0
+42,male,typical,120,295,0,normal,162,0,0.0,0,0
+41,male,typical,110,235,0,normal,153,0,0.0,0,0
+41,female,typical,126,306,0,normal,163,0,0.0,0,0
+49,female,non-anginal,130,269,0,normal,163,0,0.0,0,0
+61,male,0,134,234,0,normal,145,0,2.6,upsloping,1
+60,female,atypical,120,178,1,normal,96,0,0.0,0,0
+67,male,non-anginal,120,237,0,normal,71,0,1.0,upsloping,1
+58,male,non-anginal,100,234,0,normal,156,0,0.1,0,1
+47,male,non-anginal,110,275,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,118,1,1.0,upsloping,1
+52,male,non-anginal,125,212,0,normal,168,0,1.0,0,1
+62,male,typical,128,208,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,140,0,0.0,0,0
+57,male,non-anginal,110,201,0,normal,126,1,1.5,upsloping,0
+58,male,non-anginal,146,218,0,normal,105,0,2.0,upsloping,1
+64,male,non-anginal,128,263,0,normal,105,1,0.2,upsloping,0
+51,female,atypical,120,295,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,157,0,0.6,0,0
+43,male,non-anginal,115,303,0,normal,181,0,1.2,upsloping,0
+42,female,atypical,120,209,0,normal,173,0,0.0,upsloping,0
+67,female,non-anginal,106,223,0,normal,142,0,0.3,0,0
+76,female,atypical,140,197,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),116,0,1.1,upsloping,0
+70,male,typical,156,245,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,143,0,0.0,0,0
+57,male,typical,124,261,0,normal,141,0,0.3,0,1
+44,female,atypical,118,242,0,normal,149,0,0.3,upsloping,0
+58,female,typical,136,319,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,152,0,0.0,0,1
+60,female,0,150,240,0,normal,171,0,0.9,0,0
+44,male,atypical,120,226,0,normal,169,0,0.0,0,0
+61,male,non-anginal,138,166,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,125,1,3.6,upsloping,1
+42,male,non-anginal,136,315,0,normal,125,1,1.8,upsloping,1
+52,male,non-anginal,128,204,1,normal,156,1,1.0,upsloping,1
+59,male,atypical,126,218,1,normal,134,0,2.2,upsloping,1
+40,male,non-anginal,152,223,0,normal,181,0,0.0,0,1
+42,male,atypical,130,180,0,normal,150,0,0.0,0,0
+61,male,non-anginal,140,207,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,138,1,1.9,0,1
+66,male,non-anginal,160,228,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,138,0,2.3,0,0
+46,male,non-anginal,140,311,0,normal,120,1,1.8,upsloping,1
+71,female,non-anginal,112,149,0,normal,125,0,1.6,upsloping,0
+59,male,0,134,204,0,normal,162,0,0.8,0,1
+64,male,0,170,227,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,155,0,0.6,upsloping,0
+66,female,atypical,146,278,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,152,0,0.0,upsloping,0
+39,female,atypical,138,220,0,normal,152,0,0.0,upsloping,0
+57,male,typical,154,232,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,164,0,0.0,0,1
+58,female,non-anginal,130,197,0,normal,131,0,0.6,upsloping,0
+57,male,non-anginal,110,335,0,normal,143,1,3.0,upsloping,1
+47,male,atypical,130,253,0,normal,179,0,0.0,0,0
+55,female,non-anginal,128,205,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),130,1,2.0,upsloping,1
+35,male,typical,122,192,0,normal,174,0,0.0,0,0
+61,male,non-anginal,148,203,0,normal,161,0,0.0,0,1
+58,male,non-anginal,114,318,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),140,0,4.4,flat,1
+58,female,non-anginal,170,225,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,146,1,2.8,upsloping,1
+58,male,typical,125,220,0,normal,144,0,0.4,upsloping,0
+56,male,typical,130,221,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,163,0,0.0,0,0
+56,male,typical,120,240,0,normal,169,0,0.0,flat,0
+67,male,atypical,152,212,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,150,0,0.8,upsloping,1
+55,female,typical,132,342,0,normal,166,0,1.2,0,0
+44,male,non-anginal,120,169,0,normal,144,1,2.8,flat,1
+63,male,non-anginal,140,187,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,144,1,4.0,0,1
+63,female,non-anginal,124,197,0,normal,136,1,0.0,upsloping,1
+41,male,typical,120,157,0,normal,182,0,0.0,0,0
+59,male,non-anginal,164,176,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,90,0,1.0,upsloping,1
+57,female,non-anginal,140,241,0,normal,123,1,0.2,upsloping,1
+45,male,0,110,264,0,normal,132,0,1.2,upsloping,1
+68,male,non-anginal,144,193,1,normal,141,0,3.4,upsloping,1
+57,male,non-anginal,130,131,0,normal,115,1,1.2,upsloping,1
+57,female,typical,130,236,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,174,0,0.0,upsloping,1
+38,male,atypical,138,175,0,normal,173,0,0.0,0,0
+40,male,atypical,140,289,0,normal,172,0,0.0,upsloping,0
+49,female,non-anginal,160,180,0,normal,156,0,1.0,flat,1
+37,male,atypical,130,283,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),98,0,0.0,upsloping,0
+48,female,asymptomatic,138,214,0,normal,108,1,1.5,flat,1
+54,male,non-anginal,150,195,0,normal,122,0,0.0,upsloping,0
+39,male,non-anginal,120,339,0,normal,170,0,0.0,upsloping,0
+45,female,atypical,130,237,0,normal,170,0,0.0,upsloping,0
+54,male,atypical,110,208,0,normal,142,0,0.0,upsloping,0
+37,male,asymptomatic,140,207,0,normal,130,1,1.5,flat,1
+48,female,atypical,120,284,0,normal,120,0,0.0,upsloping,0
+37,female,non-anginal,130,211,0,normal,142,0,0.0,upsloping,0
+58,male,atypical,136,164,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),99,1,2.0,flat,1
+39,male,atypical,120,204,0,normal,145,0,0.0,upsloping,0
+49,male,asymptomatic,140,234,0,normal,140,1,1.0,flat,1
+42,female,non-anginal,115,211,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),137,0,0.0,upsloping,0
+54,female,atypical,120,273,0,normal,150,0,1.5,flat,0
+38,male,asymptomatic,110,196,0,normal,166,0,0.0,flat,1
+43,female,atypical,120,201,0,normal,165,0,0.0,upsloping,0
+60,male,asymptomatic,100,248,0,normal,125,0,1.0,flat,1
+36,male,atypical,120,267,0,normal,160,0,3.0,flat,1
+43,female,typical,100,223,0,normal,142,0,0.0,upsloping,0
+44,male,atypical,120,184,0,normal,142,0,1.0,flat,0
+49,female,atypical,124,201,0,normal,164,0,0.0,upsloping,0
+44,male,atypical,150,288,0,normal,150,1,3.0,flat,1
+40,male,non-anginal,130,215,0,normal,138,0,0.0,upsloping,0
+36,male,non-anginal,130,209,0,normal,178,0,0.0,upsloping,0
+53,male,asymptomatic,124,260,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),112,1,3.0,flat,0
+52,male,atypical,120,284,0,normal,118,0,0.0,upsloping,0
+53,female,atypical,113,468,0,normal,127,0,0.0,upsloping,0
+51,male,atypical,125,188,0,normal,145,0,0.0,upsloping,0
+53,male,non-anginal,145,518,0,normal,130,0,0.0,flat,1
+56,male,non-anginal,130,167,0,normal,114,0,0.0,upsloping,0
+54,male,asymptomatic,125,224,0,normal,122,0,2.0,flat,1
+41,male,asymptomatic,130,172,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),130,0,2.0,flat,1
+43,female,atypical,150,186,0,normal,154,0,0.0,upsloping,0
+32,male,atypical,125,254,0,normal,155,0,0.0,upsloping,0
+65,male,asymptomatic,140,306,1,normal,87,1,1.5,flat,1
+41,female,atypical,110,250,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),142,0,0.0,upsloping,0
+48,female,atypical,120,177,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),148,0,0.0,upsloping,0
+48,female,asymptomatic,150,227,0,normal,130,1,1.0,flat,0
+54,female,atypical,150,230,0,normal,130,0,0.0,upsloping,0
+54,female,non-anginal,130,294,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),100,1,0.0,flat,1
+35,male,atypical,150,264,0,normal,168,0,0.0,upsloping,0
+52,male,non-anginal,140,259,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),170,0,0.0,upsloping,0
+43,male,asymptomatic,120,175,0,normal,120,1,1.0,flat,1
+59,male,non-anginal,130,318,0,normal,120,1,1.0,flat,0
+37,male,asymptomatic,120,223,0,normal,168,0,0.0,upsloping,0
+50,male,atypical,140,216,0,normal,170,0,0.0,upsloping,0
+36,male,non-anginal,112,340,0,normal,184,0,1.0,flat,0
+41,male,asymptomatic,110,289,0,normal,170,0,0.0,flat,1
+50,male,asymptomatic,130,233,0,normal,121,1,2.0,flat,1
+47,female,asymptomatic,120,205,0,normal,98,1,2.0,flat,1
+45,male,atypical,140,224,1,normal,122,0,0.0,upsloping,0
+41,female,atypical,130,245,0,normal,150,0,0.0,upsloping,0
+52,female,asymptomatic,130,180,0,normal,140,1,1.5,flat,0
+51,female,atypical,160,194,0,normal,170,0,0.0,upsloping,0
+31,male,asymptomatic,120,270,0,normal,153,1,1.5,flat,1
+58,male,non-anginal,130,213,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),140,0,0.0,flat,1
+54,male,asymptomatic,150,365,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),134,0,1.0,upsloping,0
+52,male,asymptomatic,112,342,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),96,1,1.0,flat,1
+49,male,atypical,100,253,0,normal,174,0,0.0,upsloping,0
+43,female,non-anginal,150,254,0,normal,175,0,0.0,upsloping,0
+45,male,asymptomatic,140,224,0,normal,144,0,0.0,upsloping,0
+46,male,asymptomatic,120,277,0,normal,125,1,1.0,flat,1
+50,female,atypical,110,202,0,normal,145,0,0.0,upsloping,0
+37,female,atypical,120,260,0,normal,130,0,0.0,upsloping,0
+45,female,asymptomatic,132,297,0,normal,144,0,0.0,upsloping,0
+32,male,atypical,110,225,0,normal,184,0,0.0,upsloping,0
+52,male,asymptomatic,160,246,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),82,1,4.0,flat,1
+44,male,asymptomatic,150,412,0,normal,170,0,0.0,upsloping,0
+57,male,atypical,140,265,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),145,1,1.0,flat,1
+44,male,atypical,130,215,0,normal,135,0,0.0,upsloping,0
+52,male,asymptomatic,120,182,0,normal,150,0,0.0,flat,1
+44,female,asymptomatic,120,218,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),115,0,0.0,upsloping,0
+55,male,asymptomatic,140,268,0,normal,128,1,1.5,flat,1
+46,male,non-anginal,150,163,0,normal,116,0,0.0,upsloping,0
+32,male,asymptomatic,118,529,0,normal,130,0,0.0,flat,1
+35,female,asymptomatic,140,167,0,normal,150,0,0.0,upsloping,0
+52,male,atypical,140,100,0,normal,138,1,0.0,upsloping,0
+49,male,asymptomatic,130,206,0,normal,170,0,0.0,flat,1
+55,male,non-anginal,110,277,0,normal,160,0,0.0,upsloping,0
+54,male,atypical,120,238,0,normal,154,0,0.0,upsloping,0
+63,male,asymptomatic,150,223,0,normal,115,0,0.0,flat,1
+52,male,atypical,160,196,0,normal,165,0,0.0,upsloping,0
+56,male,asymptomatic,150,213,1,normal,125,1,1.0,flat,1
+66,male,asymptomatic,140,139,0,normal,94,1,1.0,flat,1
+65,male,asymptomatic,170,263,1,normal,112,1,2.0,flat,1
+53,female,atypical,140,216,0,normal,142,1,2.0,flat,0
+43,male,typical,120,291,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),155,0,0.0,flat,1
+55,male,asymptomatic,140,229,0,normal,110,1,0.5,flat,0
+49,female,atypical,110,208,0,normal,160,0,0.0,upsloping,0
+39,male,asymptomatic,130,307,0,normal,140,0,0.0,upsloping,0
+52,female,atypical,120,210,0,normal,148,0,0.0,upsloping,0
+48,male,asymptomatic,160,329,0,normal,92,1,1.5,flat,1
+39,female,non-anginal,110,182,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),180,0,0.0,upsloping,0
+58,male,asymptomatic,130,263,0,normal,140,1,2.0,flat,1
+43,male,atypical,142,207,0,normal,138,0,0.0,upsloping,0
+39,male,non-anginal,160,147,1,normal,160,0,0.0,upsloping,0
+56,male,asymptomatic,120,85,0,normal,140,0,0.0,upsloping,0
+41,male,atypical,125,269,0,normal,144,0,0.0,upsloping,0
+65,male,asymptomatic,130,275,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),115,1,1.0,flat,1
+51,male,asymptomatic,130,179,0,normal,100,0,0.0,upsloping,0
+40,female,asymptomatic,150,392,0,normal,130,0,2.0,flat,1
+40,male,asymptomatic,120,466,1,normal,152,1,1.0,flat,1
+46,male,asymptomatic,118,186,0,normal,124,0,0.0,flat,1
+57,male,atypical,140,260,1,normal,140,0,0.0,upsloping,0
+48,female,asymptomatic,120,254,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),110,0,0.0,upsloping,0
+34,male,atypical,150,214,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),168,0,0.0,upsloping,0
+50,male,asymptomatic,140,129,0,normal,135,0,0.0,upsloping,0
+39,male,atypical,190,241,0,normal,106,0,0.0,upsloping,0
+59,female,atypical,130,188,0,normal,124,0,1.0,flat,0
+57,male,asymptomatic,150,255,0,normal,92,1,3.0,flat,1
+47,male,asymptomatic,140,276,1,normal,125,1,0.0,upsloping,0
+38,male,atypical,140,297,0,normal,150,0,0.0,upsloping,0
+49,female,non-anginal,130,207,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),135,0,0.0,upsloping,0
+33,female,asymptomatic,100,246,0,normal,150,1,1.0,flat,1
+38,male,asymptomatic,120,282,0,normal,170,0,0.0,flat,1
+59,female,asymptomatic,130,338,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),130,1,1.5,flat,1
+35,female,typical,120,160,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),185,0,0.0,upsloping,0
+34,male,typical,140,156,0,normal,180,0,0.0,flat,1
+47,female,non-anginal,135,248,1,normal,170,0,0.0,flat,1
+52,female,non-anginal,125,272,0,normal,139,0,0.0,upsloping,0
+46,male,asymptomatic,110,240,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),140,0,0.0,upsloping,0
+58,female,atypical,180,393,0,normal,110,1,1.0,flat,1
+58,male,atypical,130,230,0,normal,150,0,0.0,upsloping,0
+54,male,atypical,120,246,0,normal,110,0,0.0,upsloping,0
+34,female,atypical,130,161,0,normal,190,0,0.0,upsloping,0
+48,female,asymptomatic,108,163,0,normal,175,0,2.0,upsloping,0
+54,female,atypical,120,230,1,normal,140,0,0.0,upsloping,0
+42,male,non-anginal,120,228,0,normal,152,1,1.5,flat,0
+38,male,non-anginal,145,292,0,normal,130,0,0.0,upsloping,0
+46,male,asymptomatic,110,202,0,normal,150,1,0.0,flat,1
+56,male,asymptomatic,170,388,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),122,1,2.0,flat,1
+56,male,asymptomatic,150,230,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),124,1,1.5,flat,1
+61,female,asymptomatic,130,294,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),120,1,1.0,flat,0
+49,male,non-anginal,115,265,0,normal,175,0,0.0,flat,1
+43,female,atypical,120,215,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),175,0,0.0,upsloping,0
+39,male,atypical,120,241,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),146,0,2.0,upsloping,0
+54,male,asymptomatic,140,166,0,normal,118,1,0.0,flat,1
+43,male,asymptomatic,150,247,0,normal,130,1,2.0,flat,1
+52,male,asymptomatic,160,331,0,normal,94,1,2.5,flat,1
+50,male,asymptomatic,140,341,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),125,1,2.5,flat,1
+47,male,asymptomatic,160,291,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),158,1,3.0,flat,1
+53,male,asymptomatic,140,243,0,normal,155,0,0.0,upsloping,0
+56,female,atypical,120,279,0,normal,150,0,1.0,flat,1
+39,male,asymptomatic,110,273,0,normal,132,0,0.0,upsloping,0
+42,male,atypical,120,198,0,normal,155,0,0.0,upsloping,0
+43,female,atypical,120,249,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),176,0,0.0,upsloping,0
+50,male,atypical,120,168,0,normal,160,0,0.0,upsloping,0
+54,male,asymptomatic,130,603,1,normal,125,1,1.0,flat,1
+39,male,atypical,130,215,0,normal,120,0,0.0,upsloping,0
+48,male,atypical,100,159,0,normal,100,0,0.0,upsloping,0
+40,male,atypical,130,275,0,normal,150,0,0.0,upsloping,0
+55,male,asymptomatic,120,270,0,normal,140,0,0.0,upsloping,0
+41,male,atypical,120,291,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),160,0,0.0,upsloping,0
+56,male,asymptomatic,155,342,1,normal,150,1,3.0,flat,1
+38,male,asymptomatic,110,190,0,normal,150,1,1.0,flat,1
+49,male,asymptomatic,140,185,0,normal,130,0,0.0,upsloping,0
+44,male,asymptomatic,130,290,0,normal,100,1,2.0,flat,1
+54,male,atypical,160,195,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),130,0,1.0,upsloping,0
+59,male,asymptomatic,140,264,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,119,1,0.0,flat,1
+49,male,asymptomatic,128,212,0,normal,96,1,0.0,flat,1
+47,male,atypical,160,263,0,normal,174,0,0.0,upsloping,0
+49,female,atypical,110,208,0,normal,160,0,0.0,upsloping,0
+42,male,atypical,120,196,0,normal,150,0,0.0,upsloping,0
+52,female,atypical,140,225,0,normal,140,0,0.0,upsloping,0
+46,male,typical,140,272,1,normal,175,0,2.0,flat,1
+50,male,asymptomatic,140,231,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),140,1,5.0,flat,1
+48,male,atypical,140,238,0,normal,118,0,0.0,upsloping,0
+58,male,asymptomatic,135,222,0,normal,100,0,0.0,upsloping,0
+58,male,non-anginal,140,179,0,normal,160,0,0.0,upsloping,0
+29,male,atypical,120,243,0,normal,160,0,0.0,upsloping,0
+40,male,non-anginal,140,235,0,normal,188,0,0.0,upsloping,0
+53,male,atypical,140,320,0,normal,162,0,0.0,upsloping,0
+49,male,non-anginal,140,187,0,normal,172,0,0.0,upsloping,0
+52,male,asymptomatic,140,266,0,normal,134,1,2.0,flat,1
+43,male,asymptomatic,140,288,0,normal,135,1,2.0,flat,1
+54,male,asymptomatic,140,216,0,normal,105,0,1.5,flat,1
+59,male,atypical,140,287,0,normal,150,0,0.0,upsloping,0
+37,male,non-anginal,130,194,0,normal,150,0,0.0,upsloping,0
+46,female,asymptomatic,130,238,0,normal,90,0,0.0,upsloping,0
+52,male,asymptomatic,130,225,0,normal,120,1,2.0,flat,1
+51,male,atypical,130,224,0,normal,150,0,0.0,upsloping,0
+52,male,asymptomatic,140,404,0,normal,124,1,2.0,flat,1
+46,male,asymptomatic,110,238,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),140,1,1.0,flat,0
+54,female,atypical,160,312,0,normal,130,0,0.0,upsloping,0
+58,male,non-anginal,160,211,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),92,0,0.0,flat,1
+58,male,atypical,130,251,0,normal,110,0,0.0,upsloping,0
+41,male,asymptomatic,120,237,1,normal,138,1,1.0,flat,1
+50,female,asymptomatic,120,328,0,normal,110,1,1.0,flat,0
+53,male,asymptomatic,180,285,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),120,1,1.5,flat,1
+46,male,asymptomatic,180,280,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),120,0,0.0,upsloping,0
+50,male,atypical,170,209,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),116,0,0.0,upsloping,0
+48,male,atypical,130,245,0,normal,160,0,0.0,upsloping,0
+45,male,non-anginal,135,192,0,normal,110,0,0.0,upsloping,0
+41,female,atypical,125,184,0,normal,180,0,0.0,upsloping,0
+62,female,typical,160,193,0,normal,116,0,0.0,upsloping,0
+49,male,asymptomatic,120,297,0,normal,132,0,1.0,flat,0
+42,male,atypical,150,268,0,normal,136,0,0.0,upsloping,0
+53,male,asymptomatic,120,246,0,normal,116,1,0.0,flat,1
+57,female,typical,130,308,0,normal,98,0,1.0,flat,0
+47,male,typical,110,249,0,normal,150,0,0.0,upsloping,0
+46,male,non-anginal,120,230,0,normal,150,0,0.0,upsloping,0
+42,male,non-anginal,160,147,0,normal,146,0,0.0,upsloping,0
+31,female,atypical,100,219,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),150,0,0.0,upsloping,0
+56,male,atypical,130,184,0,normal,100,0,0.0,upsloping,0
+50,male,asymptomatic,150,215,0,normal,140,1,0.0,upsloping,0
+35,male,atypical,120,308,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,180,0,0.0,upsloping,0
+35,male,atypical,110,257,0,normal,140,0,0.0,flat,1
+28,male,atypical,130,132,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,185,0,0.0,upsloping,0
+54,male,asymptomatic,125,216,0,normal,140,0,0.0,flat,1
+48,male,asymptomatic,106,263,1,normal,110,0,0.0,flat,1
+50,female,non-anginal,140,288,0,normal,140,1,0.0,flat,1
+56,male,non-anginal,130,276,0,normal,128,1,1.0,upsloping,0
+56,female,non-anginal,130,219,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),164,0,0.0,upsloping,0
+47,male,asymptomatic,150,226,0,normal,98,1,1.5,flat,1
+30,female,typical,170,237,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),170,0,0.0,upsloping,0
+39,male,asymptomatic,110,280,0,normal,150,0,0.0,flat,1
+54,male,non-anginal,120,217,0,normal,137,0,0.0,upsloping,0
+55,male,atypical,140,196,0,normal,150,0,0.0,upsloping,0
+29,male,atypical,140,263,0,normal,170,0,0.0,upsloping,0
+46,male,asymptomatic,130,222,0,normal,112,0,0.0,flat,1
+51,female,asymptomatic,160,303,0,normal,150,1,1.0,flat,1
+48,female,non-anginal,120,195,0,normal,125,0,0.0,upsloping,0
+33,male,non-anginal,120,298,0,normal,185,0,0.0,upsloping,0
+55,male,atypical,120,256,1,normal,137,0,0.0,upsloping,0
+50,male,asymptomatic,145,264,0,normal,150,0,0.0,flat,1
+53,male,non-anginal,120,195,0,normal,140,0,0.0,upsloping,0
+38,male,asymptomatic,92,117,0,normal,134,1,2.5,flat,1
+41,male,atypical,120,295,0,normal,170,0,0.0,upsloping,0
+37,female,asymptomatic,130,173,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),184,0,0.0,upsloping,0
+37,male,asymptomatic,130,315,0,normal,158,0,0.0,upsloping,0
+40,male,non-anginal,130,281,0,normal,167,0,0.0,upsloping,0
+38,female,atypical,120,275,0,normal,129,0,0.0,upsloping,0
+41,male,asymptomatic,112,250,0,normal,142,0,0.0,upsloping,0
+54,female,atypical,140,309,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),140,0,0.0,upsloping,0
+39,male,atypical,120,200,0,normal,160,1,1.0,flat,0
+41,male,asymptomatic,120,336,0,normal,118,1,3.0,flat,1
+55,male,typical,140,295,0,normal,136,0,0.0,flat,1
+48,male,asymptomatic,160,355,0,normal,99,1,2.0,flat,1
+48,male,asymptomatic,160,193,0,normal,102,1,3.0,flat,1
+55,male,atypical,145,326,0,normal,155,0,0.0,upsloping,0
+54,male,asymptomatic,200,198,0,normal,142,1,2.0,flat,1
+55,male,atypical,160,292,1,normal,143,1,2.0,flat,1
+43,female,atypical,120,266,0,normal,118,0,0.0,upsloping,0
+48,male,asymptomatic,160,268,0,normal,103,1,1.0,flat,1
+54,male,typical,120,171,0,normal,137,0,2.0,upsloping,0
+54,male,non-anginal,120,237,0,normal,150,1,1.5,flat,1
+48,male,asymptomatic,122,275,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),150,1,2.0,downsloping,1
+45,male,asymptomatic,130,219,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),130,1,1.0,flat,1
+49,male,asymptomatic,130,341,0,normal,120,1,1.0,flat,1
+44,male,asymptomatic,135,491,0,normal,135,0,0.0,flat,1
+48,male,asymptomatic,120,260,0,normal,115,0,2.0,flat,1
+61,male,asymptomatic,125,292,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),115,1,0.0,upsloping,0
+62,male,atypical,140,271,0,normal,152,0,1.0,upsloping,0
+55,male,asymptomatic,145,248,0,normal,96,1,2.0,flat,1
+53,female,non-anginal,120,274,0,normal,130,0,0.0,upsloping,0
+55,female,atypical,130,394,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,150,0,0.0,upsloping,0
+36,male,non-anginal,150,160,0,normal,172,0,0.0,upsloping,0
+51,female,non-anginal,150,200,0,normal,120,0,0.5,upsloping,0
+55,female,atypical,122,320,0,normal,155,0,0.0,upsloping,0
+46,male,atypical,140,275,0,normal,165,1,0.0,upsloping,0
+54,female,atypical,120,221,0,normal,138,0,1.0,upsloping,0
+46,male,asymptomatic,120,231,0,normal,115,1,0.0,flat,1
+59,male,asymptomatic,130,126,0,normal,125,0,0.0,flat,1
+47,male,non-anginal,140,193,0,normal,145,1,1.0,flat,1
+54,male,atypical,160,305,0,normal,175,0,0.0,upsloping,0
+52,male,asymptomatic,130,298,0,normal,110,1,1.0,flat,1
+34,male,atypical,98,220,0,normal,150,0,0.0,upsloping,0
+54,male,asymptomatic,130,242,0,normal,91,1,1.0,flat,1
+47,female,non-anginal,130,235,0,normal,145,0,2.0,flat,0
+45,male,asymptomatic,120,225,0,normal,140,0,0.0,upsloping,0
+32,female,atypical,105,198,0,normal,165,0,0.0,upsloping,0
+55,male,asymptomatic,140,201,0,normal,130,1,3.0,flat,1
+55,male,non-anginal,120,220,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,134,0,0.0,upsloping,0
+45,female,atypical,180,295,0,normal,180,0,0.0,upsloping,0
+59,male,non-anginal,180,213,0,normal,100,0,0.0,upsloping,0
+51,male,non-anginal,135,160,0,normal,150,0,2.0,flat,1
+52,male,asymptomatic,170,223,0,normal,126,1,1.5,flat,1
+57,female,asymptomatic,180,347,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),126,1,0.8,flat,0
+54,female,atypical,130,253,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),155,0,0.0,upsloping,0
+60,male,non-anginal,120,246,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,135,0,0.0,upsloping,0
+49,male,asymptomatic,150,222,0,normal,122,0,2.0,flat,1
+51,female,non-anginal,130,220,0,normal,160,1,2.0,upsloping,0
+55,female,atypical,110,344,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),160,0,0.0,upsloping,0
+42,male,asymptomatic,140,358,0,normal,170,0,0.0,upsloping,0
+51,female,non-anginal,110,190,0,normal,120,0,0.0,upsloping,0
+59,male,asymptomatic,140,169,0,normal,140,0,0.0,upsloping,0
+53,male,atypical,120,181,0,normal,132,0,0.0,upsloping,0
+48,female,atypical,133,308,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),156,0,2.0,upsloping,0
+36,male,atypical,120,166,0,normal,180,0,0.0,upsloping,0
+48,male,non-anginal,110,211,0,normal,138,0,0.0,upsloping,0
+47,female,atypical,140,257,0,normal,135,0,1.0,upsloping,0
+53,male,asymptomatic,130,182,0,normal,148,0,0.0,upsloping,0
+65,male,asymptomatic,115,0,0,normal,93,1,0.0,flat,1
+32,male,typical,95,0,1,normal,127,0,0.7,upsloping,1
+61,male,asymptomatic,105,0,1,normal,110,1,1.5,upsloping,1
+50,male,asymptomatic,145,0,1,normal,139,1,0.7,flat,1
+57,male,asymptomatic,110,0,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),131,1,1.4,upsloping,1
+51,male,asymptomatic,110,0,1,normal,92,0,0.0,flat,1
+47,male,asymptomatic,110,0,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),149,0,2.1,upsloping,1
+60,male,asymptomatic,160,0,1,normal,149,0,0.4,flat,1
+55,male,atypical,140,0,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),150,0,0.2,upsloping,0
+53,male,asymptomatic,125,0,1,normal,120,0,1.5,upsloping,1
+62,female,asymptomatic,120,0,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),123,1,1.7,downsloping,1
+51,male,asymptomatic,95,0,1,normal,126,0,2.2,flat,1
+51,female,asymptomatic,120,0,1,normal,127,1,1.5,upsloping,1
+55,male,asymptomatic,115,0,1,normal,155,0,0.1,flat,1
+53,male,atypical,130,0,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),120,0,0.7,downsloping,0
+58,male,asymptomatic,115,0,1,normal,138,0,0.5,upsloping,1
+57,male,asymptomatic,95,0,1,normal,182,0,0.7,downsloping,1
+65,male,asymptomatic,155,0,0,normal,154,0,1.0,upsloping,0
+60,male,asymptomatic,125,0,1,normal,110,0,0.1,upsloping,1
+41,male,asymptomatic,125,0,1,normal,176,0,1.6,upsloping,1
+34,male,asymptomatic,115,0,1,normal,154,0,0.2,upsloping,1
+53,male,asymptomatic,80,0,0,normal,141,1,2.0,downsloping,0
+74,male,atypical,145,0,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),123,0,1.3,upsloping,1
+57,male,non-anginal,105,0,1,normal,148,0,0.3,flat,1
+56,male,asymptomatic,140,0,1,normal,121,1,1.8,upsloping,1
+61,male,asymptomatic,130,0,1,normal,77,0,2.5,flat,1
+68,male,asymptomatic,145,0,1,normal,136,0,1.8,upsloping,1
+59,male,non-anginal,125,0,1,normal,175,0,2.6,flat,1
+63,male,asymptomatic,100,0,1,normal,109,0,-0.9,flat,1
+38,female,asymptomatic,105,0,1,normal,166,0,2.8,upsloping,1
+62,male,asymptomatic,115,0,1,normal,128,1,2.5,downsloping,1
+46,male,asymptomatic,100,0,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),133,0,-2.6,flat,1
+42,male,asymptomatic,105,0,1,normal,128,1,-1.5,downsloping,1
+45,male,non-anginal,110,0,0,normal,138,0,-0.1,upsloping,0
+59,male,asymptomatic,125,0,1,normal,119,1,0.9,upsloping,1
+52,male,asymptomatic,95,0,1,normal,82,1,0.8,flat,1
+60,male,asymptomatic,130,0,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),130,1,1.1,downsloping,1
+60,male,non-anginal,115,0,1,normal,143,0,2.4,upsloping,1
+56,male,asymptomatic,115,0,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),82,0,-1.0,upsloping,1
+38,male,non-anginal,100,0,0,normal,179,0,-1.1,upsloping,0
+40,male,asymptomatic,95,0,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),144,0,0.0,upsloping,1
+51,male,asymptomatic,130,0,1,normal,170,0,-0.7,upsloping,1
+62,male,typical,120,0,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,134,0,-0.8,flat,1
+72,male,non-anginal,160,0,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,114,0,1.6,flat,0
+63,male,asymptomatic,150,0,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),154,0,3.7,upsloping,1
+63,male,asymptomatic,140,0,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,149,0,2.0,upsloping,1
+64,female,asymptomatic,95,0,1,normal,145,0,1.1,downsloping,1
+43,male,asymptomatic,100,0,1,normal,122,0,1.5,downsloping,1
+64,male,asymptomatic,110,0,1,normal,114,1,1.3,downsloping,1
+61,male,asymptomatic,110,0,1,normal,113,0,1.4,flat,1
+52,male,asymptomatic,130,0,1,normal,120,0,0.0,flat,1
+51,male,asymptomatic,120,0,1,normal,104,0,0.0,flat,1
+69,male,asymptomatic,135,0,0,normal,130,0,0.0,flat,1
+59,male,asymptomatic,120,0,0,normal,115,0,0.0,flat,1
+48,male,asymptomatic,115,0,1,normal,128,0,0.0,flat,1
+69,male,asymptomatic,137,0,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),104,1,1.6,flat,1
+36,male,asymptomatic,110,0,1,normal,125,1,1.0,flat,1
+53,male,asymptomatic,120,0,1,normal,120,0,0.0,flat,1
+43,male,asymptomatic,140,0,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),140,1,0.5,upsloping,1
+56,male,asymptomatic,120,0,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),100,1,-1.0,downsloping,1
+58,male,asymptomatic,130,0,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),100,1,1.0,flat,1
+55,male,asymptomatic,120,0,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),92,0,0.3,upsloping,1
+67,male,typical,145,0,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,125,0,0.0,flat,1
+46,male,asymptomatic,115,0,0,normal,113,1,1.5,flat,1
+53,male,atypical,120,0,0,normal,95,0,0.0,flat,1
+38,male,non-anginal,115,0,0,normal,128,1,0.0,flat,1
+53,male,non-anginal,105,0,0,normal,115,0,0.0,flat,1
+62,male,non-anginal,160,0,0,normal,72,1,0.0,flat,1
+47,male,asymptomatic,160,0,0,normal,124,1,0.0,flat,1
+56,male,non-anginal,155,0,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),99,0,0.0,flat,1
+56,male,asymptomatic,120,0,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),148,0,0.0,flat,1
+56,male,non-anginal,120,0,0,normal,97,0,0.0,flat,0
+64,female,asymptomatic,200,0,0,normal,140,1,1.0,flat,1
+61,male,asymptomatic,150,0,0,normal,117,1,2.0,flat,1
+68,male,asymptomatic,135,0,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),120,1,0.0,upsloping,1
+57,male,asymptomatic,140,0,0,normal,120,1,2.0,flat,1
+63,male,asymptomatic,150,0,0,normal,86,1,2.0,flat,1
+60,male,asymptomatic,135,0,0,normal,63,1,0.5,upsloping,1
+66,male,asymptomatic,150,0,0,normal,108,1,2.0,flat,1
+63,male,asymptomatic,185,0,0,normal,98,1,0.0,upsloping,1
+59,male,asymptomatic,135,0,0,normal,115,1,1.0,flat,1
+61,male,asymptomatic,125,0,0,normal,105,1,0.0,downsloping,1
+73,female,non-anginal,160,0,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),121,0,0.0,upsloping,1
+47,male,non-anginal,155,0,0,normal,118,1,1.0,flat,1
+65,male,asymptomatic,160,0,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),122,0,1.2,flat,1
+70,male,asymptomatic,140,0,1,normal,157,1,2.0,flat,1
+50,male,asymptomatic,120,0,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),156,1,0.0,upsloping,1
+60,male,asymptomatic,160,0,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),99,1,0.5,flat,1
+50,male,asymptomatic,115,0,0,normal,120,1,0.5,flat,1
+43,male,asymptomatic,115,0,0,normal,145,1,2.0,flat,1
+38,female,asymptomatic,110,0,0,normal,156,0,0.0,flat,1
+54,male,asymptomatic,120,0,0,normal,155,0,0.0,flat,1
+61,male,asymptomatic,150,0,0,normal,105,1,0.0,flat,1
+42,male,asymptomatic,145,0,0,normal,99,1,0.0,flat,1
+53,male,asymptomatic,130,0,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,135,1,1.0,flat,1
+55,male,asymptomatic,140,0,0,normal,83,0,0.0,flat,1
+61,male,asymptomatic,160,0,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),145,0,1.0,flat,1
+51,male,asymptomatic,140,0,0,normal,60,0,0.0,flat,1
+70,male,asymptomatic,115,0,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),92,1,0.0,flat,1
+61,male,asymptomatic,130,0,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,115,0,0.0,flat,1
+38,male,asymptomatic,150,0,1,normal,120,1,0.7,flat,1
+57,male,asymptomatic,160,0,1,normal,98,1,2.0,flat,1
+38,male,asymptomatic,135,0,1,normal,150,0,0.0,flat,1
+62,female,typical,140,0,1,normal,143,0,0.0,flat,1
+58,male,asymptomatic,170,0,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),105,1,0.0,flat,1
+52,male,asymptomatic,165,0,1,normal,122,1,1.0,upsloping,1
+61,male,non-anginal,200,0,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),70,0,0.0,flat,1
+50,female,asymptomatic,160,0,1,normal,110,0,0.0,flat,1
+51,male,asymptomatic,130,0,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),163,0,0.0,flat,1
+65,male,asymptomatic,145,0,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),67,0,0.7,flat,1
+52,male,asymptomatic,135,0,1,normal,128,1,2.0,flat,1
+47,male,non-anginal,110,0,1,normal,120,1,0.0,flat,1
+35,male,asymptomatic,120,0,1,normal,130,1,1.2,flat,1
+57,male,asymptomatic,140,0,1,normal,100,1,0.0,flat,1
+62,male,asymptomatic,115,0,1,normal,72,1,-0.5,flat,1
+59,male,asymptomatic,110,0,1,normal,94,0,0.0,flat,1
+53,male,non-anginal,160,0,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,122,1,0.0,flat,1
+62,male,asymptomatic,150,0,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),78,0,2.0,flat,1
+54,male,asymptomatic,180,0,1,normal,150,0,1.5,flat,1
+56,male,asymptomatic,125,0,1,normal,103,1,1.0,flat,1
+56,male,non-anginal,125,0,1,normal,98,0,-2.0,flat,1
+54,male,asymptomatic,130,0,1,normal,110,1,3.0,flat,1
+66,female,asymptomatic,155,0,1,normal,90,0,0.0,flat,1
+63,male,asymptomatic,140,260,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),112,1,3.0,flat,1
+44,male,asymptomatic,130,209,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),127,0,0.0,upsloping,0
+60,male,asymptomatic,132,218,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),140,1,1.5,downsloping,1
+55,male,asymptomatic,142,228,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),149,1,2.5,upsloping,1
+66,male,non-anginal,110,213,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,99,1,1.3,flat,0
+66,male,non-anginal,120,0,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),120,0,-0.5,upsloping,0
+65,male,asymptomatic,150,236,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),105,1,0.0,flat,1
+60,male,non-anginal,180,0,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),140,1,1.5,flat,0
+60,male,non-anginal,120,0,1,normal,141,1,2.0,upsloping,1
+60,male,atypical,160,267,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),157,0,0.5,flat,1
+56,male,atypical,126,166,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),140,0,0.0,upsloping,0
+59,male,asymptomatic,140,0,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),117,1,1.0,flat,1
+62,male,asymptomatic,110,0,0,normal,120,1,0.5,flat,1
+63,male,non-anginal,133,0,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,120,1,1.0,flat,1
+57,male,asymptomatic,128,0,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),148,1,1.0,flat,1
+62,male,asymptomatic,120,220,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),86,0,0.0,upsloping,0
+63,male,asymptomatic,170,177,0,normal,84,1,2.5,downsloping,1
+46,male,asymptomatic,110,236,0,normal,125,1,2.0,flat,1
+63,male,asymptomatic,126,0,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),120,0,1.5,downsloping,0
+60,male,asymptomatic,152,0,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),118,1,0.0,upsloping,0
+58,male,asymptomatic,116,0,0,normal,124,0,1.0,upsloping,1
+64,male,asymptomatic,120,0,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),106,0,2.0,flat,1
+63,male,non-anginal,130,0,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),111,1,0.0,flat,1
+74,male,non-anginal,138,0,0,normal,116,0,0.2,upsloping,0
+52,male,non-anginal,128,0,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),180,0,3.0,upsloping,1
+69,male,asymptomatic,130,0,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),129,0,1.0,flat,1
+51,male,asymptomatic,128,0,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),125,1,1.2,flat,1
+60,male,asymptomatic,130,186,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),140,1,0.5,flat,1
+56,male,asymptomatic,120,100,0,normal,120,1,1.5,flat,1
+55,male,non-anginal,136,228,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),124,1,1.6,flat,1
+54,male,asymptomatic,130,0,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),117,1,1.4,flat,1
+77,male,asymptomatic,124,171,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),110,1,2.0,upsloping,1
+63,male,asymptomatic,160,230,1,normal,105,1,1.0,flat,1
+55,male,non-anginal,0,0,0,normal,155,0,1.5,flat,1
+52,male,non-anginal,122,0,0,normal,110,1,2.0,downsloping,1
+64,male,asymptomatic,144,0,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),122,1,1.0,flat,1
+60,male,asymptomatic,140,281,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),118,1,1.5,flat,1
+60,male,asymptomatic,120,0,0,normal,133,1,2.0,upsloping,0
+58,male,asymptomatic,136,203,1,normal,123,1,1.2,flat,1
+59,male,asymptomatic,154,0,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),131,1,1.5,upsloping,0
+61,male,non-anginal,120,0,0,normal,80,1,0.0,flat,1
+40,male,asymptomatic,125,0,1,normal,165,0,0.0,flat,1
+61,male,asymptomatic,134,0,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),86,0,1.5,flat,1
+41,male,asymptomatic,104,0,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),111,0,0.0,upsloping,0
+57,male,asymptomatic,139,277,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),118,1,1.9,flat,1
+63,male,asymptomatic,136,0,0,normal,84,1,0.0,flat,1
+59,male,asymptomatic,122,233,0,normal,117,1,1.3,downsloping,1
+51,male,asymptomatic,128,0,0,normal,107,0,0.0,upsloping,0
+59,male,non-anginal,131,0,0,normal,128,1,2.0,downsloping,1
+42,male,non-anginal,134,240,0,normal,160,0,0.0,upsloping,0
+55,male,non-anginal,120,0,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),125,1,2.5,flat,1
+63,female,atypical,132,0,0,normal,130,0,0.1,upsloping,0
+62,male,asymptomatic,152,153,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),97,1,1.6,upsloping,1
+56,male,atypical,124,224,1,normal,161,0,2.0,flat,0
+53,male,asymptomatic,126,0,0,normal,106,0,0.0,flat,1
+68,male,asymptomatic,138,0,0,normal,130,1,3.0,flat,1
+53,male,asymptomatic,154,0,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),140,1,1.5,flat,1
+60,male,non-anginal,141,316,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),122,1,1.7,flat,1
+62,male,atypical,131,0,0,normal,130,0,0.1,upsloping,0
+59,male,asymptomatic,178,0,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,120,1,0.0,flat,1
+51,male,asymptomatic,132,218,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,139,0,0.1,upsloping,0
+61,male,asymptomatic,110,0,1,normal,108,1,2.0,downsloping,1
+57,male,asymptomatic,130,311,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),148,1,2.0,flat,1
+56,male,non-anginal,170,0,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,123,1,2.5,flat,1
+58,male,atypical,126,0,1,normal,110,1,2.0,flat,1
+69,male,non-anginal,140,0,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),118,0,2.5,downsloping,1
+67,male,typical,142,270,1,normal,125,0,2.5,upsloping,1
+58,male,asymptomatic,120,0,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,106,1,1.5,downsloping,1
+65,male,asymptomatic,134,0,0,normal,112,1,1.1,flat,1
+63,male,atypical,139,217,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),128,1,1.2,flat,1
+55,male,atypical,110,214,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),180,0,0.4,upsloping,0
+57,male,asymptomatic,140,214,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),144,1,2.0,flat,1
+65,male,typical,140,252,0,normal,135,0,0.3,upsloping,0
+54,male,asymptomatic,136,220,0,normal,140,1,3.0,flat,1
+72,male,non-anginal,120,214,0,normal,102,1,1.0,flat,1
+75,male,asymptomatic,170,203,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),108,0,0.0,flat,1
+49,male,typical,130,0,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),145,0,3.0,flat,1
+51,male,non-anginal,137,339,0,normal,127,1,1.7,flat,1
+60,male,asymptomatic,142,216,0,normal,110,1,2.5,flat,1
+64,female,asymptomatic,142,276,0,normal,140,1,1.0,flat,1
+58,male,asymptomatic,132,458,1,normal,69,0,1.0,downsloping,0
+61,male,asymptomatic,146,241,0,normal,148,1,3.0,downsloping,1
+67,male,asymptomatic,160,384,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),130,1,0.0,flat,1
+62,male,asymptomatic,135,297,0,normal,130,1,1.0,flat,1
+65,male,asymptomatic,136,248,0,normal,140,1,4.0,downsloping,1
+63,male,asymptomatic,130,308,0,normal,138,1,2.0,flat,1
+69,male,asymptomatic,140,208,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),140,1,2.0,flat,1
+51,male,asymptomatic,132,227,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),138,0,0.2,upsloping,0
+62,male,asymptomatic,158,210,1,normal,112,1,3.0,downsloping,1
+55,male,non-anginal,136,245,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),131,1,1.2,flat,1
+75,male,asymptomatic,136,225,0,normal,112,1,3.0,flat,1
+40,male,non-anginal,106,240,0,normal,80,1,0.0,upsloping,0
+67,male,asymptomatic,120,0,1,normal,150,0,1.5,downsloping,1
+58,male,asymptomatic,110,198,0,normal,110,0,0.0,flat,1
+60,male,asymptomatic,136,195,0,normal,126,0,0.3,upsloping,0
+63,male,asymptomatic,160,267,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),88,1,2.0,flat,1
+35,male,non-anginal,123,161,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),153,0,-0.1,upsloping,0
+62,male,typical,112,258,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),150,1,1.3,flat,1
+43,male,asymptomatic,122,0,0,normal,120,0,0.5,upsloping,1
+63,male,non-anginal,130,0,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),160,0,3.0,flat,0
+68,male,non-anginal,150,195,1,normal,132,0,0.0,0,1
+65,male,asymptomatic,150,235,0,normal,120,1,1.5,flat,1
+48,male,non-anginal,102,0,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),110,1,1.0,downsloping,1
+63,male,asymptomatic,96,305,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),121,1,1.0,upsloping,1
+64,male,asymptomatic,130,223,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),128,0,0.5,flat,0
+61,male,asymptomatic,120,282,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),135,1,4.0,downsloping,1
+50,male,asymptomatic,144,349,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,120,1,1.0,upsloping,1
+59,male,asymptomatic,124,160,0,normal,117,1,1.0,flat,1
+55,male,asymptomatic,150,160,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),150,0,0.0,upsloping,0
+45,male,non-anginal,130,236,0,normal,144,0,0.1,upsloping,0
+65,male,asymptomatic,144,312,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,113,1,1.7,flat,1
+61,male,atypical,139,283,0,normal,135,0,0.3,upsloping,0
+49,male,non-anginal,131,142,0,normal,127,1,1.5,flat,1
+72,male,asymptomatic,143,211,0,normal,109,1,1.4,flat,1
+50,male,asymptomatic,133,218,0,normal,128,1,1.1,flat,1
+64,male,asymptomatic,143,306,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),115,1,1.8,flat,1
+55,male,asymptomatic,116,186,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),102,0,0.0,flat,1
+63,male,asymptomatic,110,252,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),140,1,2.0,flat,1
+59,male,asymptomatic,125,222,0,normal,135,1,2.5,downsloping,1
+56,male,asymptomatic,130,0,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,122,1,1.0,flat,1
+62,male,non-anginal,133,0,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),119,1,1.2,flat,1
+74,male,asymptomatic,150,258,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),130,1,4.0,downsloping,1
+54,male,asymptomatic,130,202,1,normal,112,1,2.0,flat,1
+57,male,asymptomatic,110,197,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,100,0,0.0,upsloping,0
+62,male,non-anginal,138,204,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),122,1,1.2,flat,1
+76,male,non-anginal,104,113,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,120,0,3.5,downsloping,1
+54,female,asymptomatic,138,274,0,normal,105,1,1.5,flat,1
+70,male,asymptomatic,170,192,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),129,1,3.0,downsloping,1
+61,female,atypical,140,298,1,normal,120,1,0.0,upsloping,0
+48,male,asymptomatic,132,272,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),139,0,0.2,upsloping,0
+48,male,non-anginal,132,220,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),162,0,0.0,flat,1
+61,male,typical,142,200,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),100,0,1.5,downsloping,1
+66,male,asymptomatic,112,261,0,normal,140,0,1.5,upsloping,1
+68,male,typical,139,181,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),135,0,0.2,upsloping,0
+55,male,asymptomatic,172,260,0,normal,73,0,2.0,flat,1
+62,male,non-anginal,120,220,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,86,0,0.0,upsloping,0
+71,male,non-anginal,144,221,0,normal,108,1,1.8,flat,1
+74,male,typical,145,216,1,normal,116,1,1.8,flat,1
+53,male,non-anginal,155,175,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),160,0,0.3,upsloping,0
+58,male,non-anginal,150,219,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),118,1,0.0,flat,1
+75,male,asymptomatic,160,310,1,normal,112,1,2.0,downsloping,0
+56,male,non-anginal,137,208,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),122,1,1.8,flat,1
+58,male,non-anginal,137,232,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),124,1,1.4,flat,1
+64,male,asymptomatic,134,273,0,normal,102,1,4.0,downsloping,1
+54,male,non-anginal,133,203,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),137,0,0.2,upsloping,0
+54,male,atypical,132,182,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),141,0,0.1,upsloping,0
+59,male,asymptomatic,140,274,0,normal,154,1,2.0,flat,0
+55,male,asymptomatic,135,204,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),126,1,1.1,flat,1
+57,male,asymptomatic,144,270,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),160,1,2.0,flat,1
+61,male,asymptomatic,141,292,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),115,1,1.7,flat,1
+41,male,asymptomatic,150,171,0,normal,128,1,1.5,flat,0
+71,male,asymptomatic,130,221,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),115,1,0.0,flat,1
+38,male,asymptomatic,110,289,0,normal,105,1,1.5,downsloping,1
+55,male,asymptomatic,158,217,0,normal,110,1,2.5,flat,1
+56,male,asymptomatic,128,223,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),119,1,2.0,downsloping,1
+69,male,asymptomatic,140,110,1,normal,109,1,1.5,flat,1
+64,male,asymptomatic,150,193,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),135,1,0.5,flat,1
+72,male,asymptomatic,160,123,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,130,0,1.5,flat,1
+69,male,asymptomatic,142,210,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),112,1,1.5,flat,1
+56,male,asymptomatic,137,282,1,normal,126,1,1.2,flat,1
+62,male,asymptomatic,139,170,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),120,1,3.0,flat,1
+67,male,asymptomatic,146,369,0,normal,110,1,1.9,flat,1
+57,male,asymptomatic,156,173,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,119,1,3.0,downsloping,1
+69,male,asymptomatic,145,289,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),110,1,1.8,flat,1
+51,male,asymptomatic,131,152,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,130,1,1.0,flat,1
+48,male,asymptomatic,140,208,0,normal,159,1,1.5,upsloping,1
+69,male,asymptomatic,122,216,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,84,1,0.0,flat,1
+69,male,non-anginal,142,271,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,126,0,0.3,upsloping,0
+64,male,asymptomatic,141,244,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),116,1,1.5,flat,1
+57,male,atypical,180,285,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),120,0,0.8,flat,1
+53,male,asymptomatic,124,243,0,normal,122,1,2.0,flat,1
+37,male,non-anginal,118,240,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,165,0,1.0,flat,0
+67,male,asymptomatic,140,219,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),122,1,2.0,flat,1
+74,male,non-anginal,140,237,1,normal,94,0,0.0,flat,1
+63,male,atypical,136,165,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),133,0,0.2,upsloping,0
+58,male,asymptomatic,100,213,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),110,0,0.0,upsloping,0
+61,male,asymptomatic,190,287,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,150,1,2.0,downsloping,1
+64,male,asymptomatic,130,258,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,130,0,0.0,flat,1
+58,male,asymptomatic,160,256,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,113,1,1.0,upsloping,1
+60,male,asymptomatic,130,186,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,140,1,0.5,flat,1
+57,male,asymptomatic,122,264,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,100,0,0.0,flat,1
+55,male,non-anginal,133,185,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),136,0,0.2,upsloping,0
+55,male,asymptomatic,120,226,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,127,1,1.7,downsloping,1
+56,male,asymptomatic,130,203,1,normal,98,0,1.5,flat,1
+57,male,asymptomatic,130,207,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),96,1,1.0,flat,0
+61,male,non-anginal,140,284,0,normal,123,1,1.3,flat,1
+61,male,non-anginal,120,337,0,normal,98,1,0.0,flat,1
+58,male,non-anginal,150,219,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),118,1,0.0,flat,1
+74,male,asymptomatic,155,310,0,normal,112,1,1.5,downsloping,1
+68,male,non-anginal,134,254,1,normal,151,1,0.0,upsloping,0
+51,female,asymptomatic,114,258,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,96,0,1.0,upsloping,0
+62,male,asymptomatic,160,254,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),108,1,3.0,flat,1
+53,male,asymptomatic,144,300,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),128,1,1.5,flat,1
+62,male,asymptomatic,158,170,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),138,1,0.0,flat,1
+46,male,asymptomatic,134,310,0,normal,126,0,0.0,flat,1
+54,female,asymptomatic,127,333,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),154,0,0.0,flat,1
+62,male,typical,135,139,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),137,0,0.2,upsloping,0
+55,male,asymptomatic,122,223,1,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),100,0,0.0,flat,1
+58,male,asymptomatic,140,385,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,135,0,0.3,upsloping,0
+62,male,atypical,120,254,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,93,1,0.0,flat,1
+70,male,asymptomatic,130,322,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,109,0,2.4,flat,1
+67,female,non-anginal,115,564,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,160,0,1.6,flat,0
+57,male,atypical,124,261,0,normal,141,0,0.3,upsloping,1
+64,male,asymptomatic,128,263,0,normal,105,1,0.2,flat,0
+74,female,atypical,120,269,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,121,1,0.2,upsloping,0
+65,male,asymptomatic,120,177,0,normal,140,0,0.4,upsloping,0
+56,male,non-anginal,130,256,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,142,1,0.6,flat,1
+59,male,asymptomatic,110,239,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,142,1,1.2,flat,1
+60,male,asymptomatic,140,293,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,170,0,1.2,flat,1
+63,female,asymptomatic,150,407,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,154,0,4.0,flat,1
+59,male,asymptomatic,135,234,0,normal,161,0,0.5,flat,0
+53,male,asymptomatic,142,226,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,111,1,0.0,upsloping,0
+44,male,non-anginal,140,235,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,180,0,0.0,upsloping,0
+61,male,typical,134,234,0,normal,145,0,2.6,flat,1
+57,female,asymptomatic,128,303,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,159,0,0.0,upsloping,0
+71,female,asymptomatic,112,149,0,normal,125,0,1.6,flat,0
+46,male,asymptomatic,140,311,0,normal,120,1,1.8,flat,1
+53,male,asymptomatic,140,203,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,155,1,3.1,downsloping,1
+64,male,typical,110,211,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,144,1,1.8,flat,0
+40,male,typical,140,199,0,normal,178,1,1.4,upsloping,0
+67,male,asymptomatic,120,229,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,129,1,2.6,flat,1
+48,male,atypical,130,245,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,180,0,0.2,flat,0
+43,male,asymptomatic,115,303,0,normal,181,0,1.2,flat,0
+47,male,asymptomatic,112,204,0,normal,143,0,0.1,upsloping,0
+54,female,atypical,132,288,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,159,1,0.0,upsloping,0
+48,female,non-anginal,130,275,0,normal,139,0,0.2,upsloping,0
+46,female,asymptomatic,138,243,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,152,1,0.0,flat,0
+51,female,non-anginal,120,295,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,157,0,0.6,upsloping,0
+58,male,non-anginal,112,230,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,165,0,2.5,flat,1
+71,female,non-anginal,110,265,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,130,0,0.0,upsloping,0
+57,male,non-anginal,128,229,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,150,0,0.4,flat,1
+66,male,asymptomatic,160,228,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,138,0,2.3,upsloping,0
+37,female,non-anginal,120,215,0,normal,170,0,0.0,upsloping,0
+59,male,asymptomatic,170,326,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,140,1,3.4,downsloping,1
+50,male,asymptomatic,144,200,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,126,1,0.9,flat,1
+48,male,asymptomatic,130,256,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,150,1,0.0,upsloping,1
+61,male,asymptomatic,140,207,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,138,1,1.9,upsloping,1
+59,male,typical,160,273,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,125,0,0.0,upsloping,1
+42,male,non-anginal,130,180,0,normal,150,0,0.0,upsloping,0
+48,male,asymptomatic,122,222,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,186,0,0.0,upsloping,0
+40,male,asymptomatic,152,223,0,normal,181,0,0.0,upsloping,1
+62,female,asymptomatic,124,209,0,normal,163,0,0.0,upsloping,0
+44,male,non-anginal,130,233,0,normal,179,1,0.4,upsloping,0
+46,male,atypical,101,197,1,normal,156,0,0.0,upsloping,0
+59,male,non-anginal,126,218,1,normal,134,0,2.2,flat,1
+58,male,non-anginal,140,211,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,165,0,0.0,upsloping,0
+49,male,non-anginal,118,149,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,126,0,0.8,upsloping,1
+44,male,asymptomatic,110,197,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,177,0,0.0,upsloping,1
+66,male,atypical,160,246,0,normal,120,1,0.0,flat,1
+65,female,asymptomatic,150,225,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,114,0,1.0,flat,1
+42,male,asymptomatic,136,315,0,normal,125,1,1.8,flat,1
+52,male,atypical,128,205,1,normal,184,0,0.0,upsloping,0
+65,female,non-anginal,140,417,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,157,0,0.8,upsloping,0
+63,female,atypical,140,195,0,normal,179,0,0.0,upsloping,0
+45,female,atypical,130,234,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,175,0,0.6,flat,0
+41,female,atypical,105,198,0,normal,168,0,0.0,upsloping,0
+61,male,asymptomatic,138,166,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,125,1,3.6,flat,1
+60,female,non-anginal,120,178,1,normal,96,0,0.0,upsloping,0
+59,female,asymptomatic,174,249,0,normal,143,1,0.0,flat,1
+62,male,atypical,120,281,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,103,0,1.4,flat,1
+57,male,non-anginal,150,126,1,normal,173,0,0.2,upsloping,0
+51,female,asymptomatic,130,305,0,normal,142,1,1.2,flat,1
+44,male,non-anginal,120,226,0,normal,169,0,0.0,upsloping,0
+60,female,typical,150,240,0,normal,171,0,0.9,upsloping,0
+63,male,typical,145,233,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,150,0,2.3,downsloping,0
+57,male,asymptomatic,150,276,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,112,1,0.6,flat,1
+51,male,asymptomatic,140,261,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,186,1,0.0,upsloping,0
+58,female,atypical,136,319,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,152,0,0.0,upsloping,1
+44,female,non-anginal,118,242,0,normal,149,0,0.3,flat,0
+47,male,non-anginal,108,243,0,normal,152,0,0.0,upsloping,1
+61,male,asymptomatic,120,260,0,normal,140,1,3.6,flat,1
+57,female,asymptomatic,120,354,0,normal,163,1,0.6,upsloping,0
+70,male,atypical,156,245,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,143,0,0.0,upsloping,0
+76,female,non-anginal,140,197,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),116,0,1.1,flat,0
+67,female,asymptomatic,106,223,0,normal,142,0,0.3,upsloping,0
+45,male,asymptomatic,142,309,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,147,1,0.0,flat,1
+45,male,asymptomatic,104,208,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,148,1,3.0,flat,0
+39,female,non-anginal,94,199,0,normal,179,0,0.0,upsloping,0
+42,female,non-anginal,120,209,0,normal,173,0,0.0,flat,0
+56,male,atypical,120,236,0,normal,178,0,0.8,upsloping,0
+58,male,asymptomatic,146,218,0,normal,105,0,2.0,flat,1
+35,male,asymptomatic,120,198,0,normal,130,1,1.6,flat,1
+58,male,asymptomatic,150,270,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,111,1,0.8,upsloping,1
+41,male,non-anginal,130,214,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,168,0,2.0,flat,0
+57,male,asymptomatic,110,201,0,normal,126,1,1.5,flat,0
+42,male,typical,148,244,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,178,0,0.8,upsloping,0
+62,male,atypical,128,208,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,140,0,0.0,upsloping,0
+59,male,typical,178,270,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,145,0,4.2,downsloping,0
+41,female,atypical,126,306,0,normal,163,0,0.0,upsloping,0
+50,male,asymptomatic,150,243,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,128,0,2.6,flat,1
+59,male,atypical,140,221,0,normal,164,1,0.0,upsloping,0
+61,female,asymptomatic,130,330,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,169,0,0.0,upsloping,1
+54,male,asymptomatic,124,266,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,109,1,2.2,flat,1
+54,male,asymptomatic,110,206,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,108,1,0.0,flat,1
+52,male,asymptomatic,125,212,0,normal,168,0,1.0,upsloping,1
+47,male,asymptomatic,110,275,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,118,1,1.0,flat,1
+66,male,asymptomatic,120,302,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,151,0,0.4,flat,0
+58,male,asymptomatic,100,234,0,normal,156,0,0.1,upsloping,1
+64,female,non-anginal,140,313,0,normal,133,0,0.2,upsloping,0
+50,female,atypical,120,244,0,normal,162,0,1.1,upsloping,0
+44,female,non-anginal,108,141,0,normal,175,0,0.6,flat,0
+67,male,asymptomatic,120,237,0,normal,71,0,1.0,flat,1
+49,female,asymptomatic,130,269,0,normal,163,0,0.0,upsloping,0
+57,male,asymptomatic,165,289,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,124,0,1.0,flat,1
+63,male,asymptomatic,130,254,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,147,0,1.4,flat,1
+48,male,asymptomatic,124,274,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,166,0,0.5,flat,1
+51,male,non-anginal,100,222,0,normal,143,1,1.2,flat,0
+60,female,asymptomatic,150,258,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,157,0,2.6,flat,1
+59,male,asymptomatic,140,177,0,normal,162,1,0.0,upsloping,1
+45,female,atypical,112,160,0,normal,138,0,0.0,flat,0
+55,female,asymptomatic,180,327,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),117,1,3.4,flat,1
+41,male,atypical,110,235,0,normal,153,0,0.0,upsloping,0
+60,female,asymptomatic,158,305,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,161,0,0.0,upsloping,1
+54,female,non-anginal,135,304,1,normal,170,0,0.0,upsloping,0
+42,male,atypical,120,295,0,normal,162,0,0.0,upsloping,0
+49,female,atypical,134,271,0,normal,162,0,0.0,flat,0
+46,male,asymptomatic,120,249,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,144,0,0.8,upsloping,1
+56,female,asymptomatic,200,288,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,133,1,4.0,downsloping,1
+66,female,typical,150,226,0,normal,114,0,2.6,downsloping,0
+56,male,asymptomatic,130,283,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,103,1,1.6,downsloping,1
+49,male,non-anginal,120,188,0,normal,139,0,2.0,flat,1
+54,male,asymptomatic,122,286,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,116,1,3.2,flat,1
+57,male,asymptomatic,152,274,0,normal,88,1,1.2,flat,1
+65,female,non-anginal,160,360,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,151,0,0.8,upsloping,0
+54,male,non-anginal,125,273,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,152,0,0.5,downsloping,0
+54,female,non-anginal,160,201,0,normal,163,0,0.0,upsloping,0
+62,male,asymptomatic,120,267,0,normal,99,1,1.8,flat,1
+52,female,non-anginal,136,196,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,169,0,0.1,flat,0
+52,male,atypical,134,201,0,normal,158,0,0.8,upsloping,0
+60,male,asymptomatic,117,230,1,normal,160,1,1.4,upsloping,1
+63,female,asymptomatic,108,269,0,normal,169,1,1.8,flat,1
+66,male,asymptomatic,112,212,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,132,1,0.1,upsloping,1
+42,male,asymptomatic,140,226,0,normal,178,0,0.0,upsloping,0
+64,male,asymptomatic,120,246,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,96,1,2.2,downsloping,1
+54,male,non-anginal,150,232,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,165,0,1.6,upsloping,0
+46,female,non-anginal,142,177,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,160,1,1.4,downsloping,0
+67,female,non-anginal,152,277,0,normal,172,0,0.0,upsloping,0
+56,male,asymptomatic,125,249,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,144,1,1.2,flat,1
+34,female,atypical,118,210,0,normal,192,0,0.7,upsloping,0
+57,male,asymptomatic,132,207,0,normal,168,1,0.0,upsloping,0
+64,male,asymptomatic,145,212,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,132,0,2.0,flat,1
+59,male,asymptomatic,138,271,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,182,0,0.0,upsloping,0
+50,male,non-anginal,140,233,0,normal,163,0,0.6,flat,1
+51,male,typical,125,213,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,125,1,1.4,upsloping,0
+54,male,atypical,192,283,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,195,0,0.0,upsloping,1
+53,male,asymptomatic,123,282,0,normal,95,1,2.0,flat,1
+52,male,asymptomatic,112,230,0,normal,160,0,0.0,upsloping,1
+40,male,asymptomatic,110,167,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,114,1,2.0,flat,1
+58,male,non-anginal,132,224,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,173,0,3.2,upsloping,1
+41,female,non-anginal,112,268,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,172,1,0.0,upsloping,0
+41,male,non-anginal,112,250,0,normal,179,0,0.0,upsloping,0
+50,female,non-anginal,120,219,0,normal,158,0,1.6,flat,0
+54,female,non-anginal,108,267,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,167,0,0.0,upsloping,0
+64,female,asymptomatic,130,303,0,normal,122,0,2.0,flat,0
+51,female,non-anginal,130,256,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,149,0,0.5,upsloping,0
+46,female,atypical,105,204,0,normal,172,0,0.0,upsloping,0
+55,male,asymptomatic,140,217,0,normal,111,1,5.6,downsloping,1
+45,male,atypical,128,308,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,170,0,0.0,upsloping,0
+56,male,typical,120,193,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,162,0,1.9,flat,0
+66,female,asymptomatic,178,228,1,normal,165,1,1.0,flat,1
+38,male,typical,120,231,0,normal,182,1,3.8,flat,1
+62,female,asymptomatic,150,244,0,normal,154,1,1.4,flat,1
+55,male,atypical,130,262,0,normal,155,0,0.0,upsloping,0
+58,male,asymptomatic,128,259,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,130,1,3.0,flat,1
+43,male,asymptomatic,110,211,0,normal,161,0,0.0,upsloping,0
+64,female,asymptomatic,180,325,0,normal,154,1,0.0,upsloping,0
+50,female,asymptomatic,110,254,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,159,0,0.0,upsloping,0
+53,male,non-anginal,130,197,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,152,0,1.2,downsloping,0
+45,female,asymptomatic,138,236,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,152,1,0.2,flat,0
+65,male,typical,138,282,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,174,0,1.4,flat,1
+69,male,typical,160,234,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,131,0,0.1,flat,0
+69,male,non-anginal,140,254,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,146,0,2.0,flat,1
+67,male,asymptomatic,100,299,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,125,1,0.9,flat,1
+68,female,non-anginal,120,211,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,115,0,1.5,flat,0
+34,male,typical,118,182,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,174,0,0.0,upsloping,0
+62,female,asymptomatic,138,294,1,normal,106,0,1.9,flat,1
+51,male,asymptomatic,140,298,0,normal,122,1,4.2,flat,1
+46,male,non-anginal,150,231,0,normal,147,0,3.6,flat,1
+67,male,asymptomatic,125,254,1,normal,163,0,0.2,flat,1
+50,male,non-anginal,129,196,0,normal,163,0,0.0,upsloping,0
+42,male,non-anginal,120,240,1,normal,194,0,0.8,downsloping,0
+56,female,asymptomatic,134,409,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,150,1,1.9,flat,1
+41,male,asymptomatic,110,172,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,158,0,0.0,upsloping,1
+42,female,asymptomatic,102,265,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,122,0,0.6,flat,0
+53,male,non-anginal,130,246,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,173,0,0.0,upsloping,0
+43,male,non-anginal,130,315,0,normal,162,0,1.9,upsloping,0
+56,male,asymptomatic,132,184,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,105,1,2.1,flat,1
+52,male,asymptomatic,108,233,1,normal,147,0,0.1,upsloping,0
+62,female,asymptomatic,140,394,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,157,0,1.2,flat,0
+70,male,non-anginal,160,269,0,normal,112,1,2.9,flat,1
+54,male,asymptomatic,140,239,0,normal,160,0,1.2,upsloping,0
+70,male,asymptomatic,145,174,0,normal,125,1,2.6,downsloping,1
+54,male,atypical,108,309,0,normal,156,0,0.0,upsloping,0
+35,male,asymptomatic,126,282,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,156,1,0.0,upsloping,1
+48,male,non-anginal,124,255,1,normal,175,0,0.0,upsloping,0
+55,female,atypical,135,250,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,161,0,1.4,flat,0
+58,female,asymptomatic,100,248,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,122,0,1.0,flat,0
+54,female,non-anginal,110,214,0,normal,158,0,1.6,flat,0
+69,female,typical,140,239,0,normal,151,0,1.8,upsloping,0
+77,male,asymptomatic,125,304,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,162,1,0.0,upsloping,1
+68,male,non-anginal,118,277,0,normal,151,0,1.0,upsloping,0
+58,male,asymptomatic,125,300,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,171,0,0.0,upsloping,1
+60,male,asymptomatic,125,258,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,141,1,2.8,flat,1
+51,male,asymptomatic,140,299,0,normal,173,1,1.6,upsloping,1
+55,male,asymptomatic,160,289,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,145,1,0.8,flat,1
+52,male,typical,152,298,1,normal,178,0,1.2,flat,0
+60,female,non-anginal,102,318,0,normal,160,0,0.0,upsloping,0
+58,male,non-anginal,105,240,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,154,1,0.6,flat,0
+64,male,non-anginal,125,309,0,normal,131,1,1.8,flat,1
+37,male,non-anginal,130,250,0,normal,187,0,3.5,downsloping,0
+59,male,typical,170,288,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,159,0,0.2,flat,1
+51,male,non-anginal,125,245,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,166,0,2.4,flat,0
+43,female,non-anginal,122,213,0,normal,165,0,0.2,flat,0
+58,male,asymptomatic,128,216,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,131,1,2.2,flat,1
+29,male,atypical,130,204,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,202,0,0.0,upsloping,0
+41,female,atypical,130,204,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,172,0,1.4,upsloping,0
+63,female,non-anginal,135,252,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,172,0,0.0,upsloping,0
+51,male,non-anginal,94,227,0,normal,154,1,0.0,upsloping,0
+54,male,non-anginal,120,258,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,147,0,0.4,flat,0
+44,male,atypical,120,220,0,normal,170,0,0.0,upsloping,0
+54,male,asymptomatic,110,239,0,normal,126,1,2.8,flat,1
+65,male,asymptomatic,135,254,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,127,0,2.8,flat,1
+57,male,non-anginal,150,168,0,normal,174,0,1.6,upsloping,0
+63,male,asymptomatic,130,330,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,132,1,1.8,upsloping,1
+35,female,asymptomatic,138,183,0,normal,182,0,1.4,upsloping,0
+41,male,atypical,135,203,0,normal,132,0,0.0,flat,0
+62,female,non-anginal,130,263,0,normal,97,0,1.2,flat,1
+43,female,asymptomatic,132,341,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,136,1,3.0,flat,1
+58,female,typical,150,283,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,162,0,1.0,upsloping,0
+52,male,typical,118,186,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,190,0,0.0,flat,0
+61,female,asymptomatic,145,307,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,146,1,1.0,flat,1
+39,male,asymptomatic,118,219,0,normal,140,0,1.2,flat,1
+45,male,asymptomatic,115,260,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,185,0,0.0,upsloping,0
+52,male,asymptomatic,128,255,0,normal,161,1,0.0,upsloping,1
+62,male,non-anginal,130,231,0,normal,146,0,1.8,flat,0
+62,female,asymptomatic,160,164,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,145,0,6.2,downsloping,1
+53,female,asymptomatic,138,234,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,160,0,0.0,upsloping,0
+43,male,asymptomatic,120,177,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,120,1,2.5,flat,1
+47,male,non-anginal,138,257,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,156,0,0.0,upsloping,0
+52,male,atypical,120,325,0,normal,172,0,0.2,upsloping,0
+68,male,non-anginal,180,274,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,150,1,1.6,flat,1
+39,male,non-anginal,140,321,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,182,0,0.0,upsloping,0
+53,female,asymptomatic,130,264,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,143,0,0.4,flat,0
+62,female,asymptomatic,140,268,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,160,0,3.6,downsloping,1
+51,female,non-anginal,140,308,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,142,0,1.5,upsloping,0
+60,male,asymptomatic,130,253,0,normal,144,1,1.4,upsloping,1
+65,male,asymptomatic,110,248,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,158,0,0.6,upsloping,1
+65,female,non-anginal,155,269,0,normal,148,0,0.8,upsloping,0
+60,male,non-anginal,140,185,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,155,0,3.0,flat,1
+60,male,asymptomatic,145,282,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,142,1,2.8,flat,1
+54,male,asymptomatic,120,188,0,normal,113,0,1.4,flat,1
+44,male,atypical,130,219,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,188,0,0.0,upsloping,0
+44,male,asymptomatic,112,290,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,153,0,0.0,upsloping,1
+51,male,non-anginal,110,175,0,normal,123,0,0.6,upsloping,0
+59,male,non-anginal,150,212,1,normal,157,0,1.6,upsloping,0
+71,female,atypical,160,302,0,normal,162,0,0.4,upsloping,0
+61,male,non-anginal,150,243,1,normal,137,1,1.0,flat,0
+55,male,asymptomatic,132,353,0,normal,132,1,1.2,flat,1
+64,male,non-anginal,140,335,0,normal,158,0,0.0,upsloping,1
+43,male,asymptomatic,150,247,0,normal,171,0,1.5,upsloping,0
+58,female,non-anginal,120,340,0,normal,172,0,0.0,upsloping,0
+60,male,asymptomatic,130,206,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,132,1,2.4,flat,1
+58,male,atypical,120,284,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,160,0,1.8,flat,1
+49,male,atypical,130,266,0,normal,171,0,0.6,upsloping,0
+48,male,atypical,110,229,0,normal,168,0,1.0,downsloping,1
+52,male,non-anginal,172,199,1,normal,162,0,0.5,upsloping,0
+44,male,atypical,120,263,0,normal,173,0,0.0,upsloping,0
+56,female,atypical,140,294,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,153,0,1.3,flat,0
+57,male,asymptomatic,140,192,0,normal,148,0,0.4,flat,0
+67,male,asymptomatic,160,286,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,108,1,1.5,flat,1
+63,male,typical,145,233,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,150,0,2.3,downsloping,0
+67,male,asymptomatic,160,286,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,108,1,1.5,flat,1
+67,male,asymptomatic,120,229,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,129,1,2.6,flat,1
+37,male,non-anginal,130,250,0,normal,187,0,3.5,downsloping,0
+41,female,atypical,130,204,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,172,0,1.4,upsloping,0
+56,male,atypical,120,236,0,normal,178,0,0.8,upsloping,0
+62,female,asymptomatic,140,268,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,160,0,3.6,downsloping,1
+57,female,asymptomatic,120,354,0,normal,163,1,0.6,upsloping,0
+63,male,asymptomatic,130,254,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,147,0,1.4,flat,1
+53,male,asymptomatic,140,203,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,155,1,3.1,downsloping,1
+57,male,asymptomatic,140,192,0,normal,148,0,0.4,flat,0
+56,female,atypical,140,294,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,153,0,1.3,flat,0
+56,male,non-anginal,130,256,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,142,1,0.6,flat,1
+44,male,atypical,120,263,0,normal,173,0,0.0,upsloping,0
+52,male,non-anginal,172,199,1,normal,162,0,0.5,upsloping,0
+57,male,non-anginal,150,168,0,normal,174,0,1.6,upsloping,0
+48,male,atypical,110,229,0,normal,168,0,1.0,downsloping,1
+54,male,asymptomatic,140,239,0,normal,160,0,1.2,upsloping,0
+48,female,non-anginal,130,275,0,normal,139,0,0.2,upsloping,0
+49,male,atypical,130,266,0,normal,171,0,0.6,upsloping,0
+64,male,typical,110,211,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,144,1,1.8,flat,0
+58,female,typical,150,283,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,162,0,1.0,upsloping,0
+58,male,atypical,120,284,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,160,0,1.8,flat,1
+58,male,non-anginal,132,224,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,173,0,3.2,upsloping,1
+60,male,asymptomatic,130,206,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,132,1,2.4,flat,1
+50,female,non-anginal,120,219,0,normal,158,0,1.6,flat,0
+58,female,non-anginal,120,340,0,normal,172,0,0.0,upsloping,0
+66,female,typical,150,226,0,normal,114,0,2.6,downsloping,0
+43,male,asymptomatic,150,247,0,normal,171,0,1.5,upsloping,0
+40,male,asymptomatic,110,167,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,114,1,2.0,flat,1
+69,female,typical,140,239,0,normal,151,0,1.8,upsloping,0
+60,male,asymptomatic,117,230,1,normal,160,1,1.4,upsloping,1
+64,male,non-anginal,140,335,0,normal,158,0,0.0,upsloping,1
+59,male,asymptomatic,135,234,0,normal,161,0,0.5,flat,0
+44,male,non-anginal,130,233,0,normal,179,1,0.4,upsloping,0
+42,male,asymptomatic,140,226,0,normal,178,0,0.0,upsloping,0
+43,male,asymptomatic,120,177,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,120,1,2.5,flat,1
+57,male,asymptomatic,150,276,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,112,1,0.6,flat,1
+55,male,asymptomatic,132,353,0,normal,132,1,1.2,flat,1
+61,male,non-anginal,150,243,1,normal,137,1,1.0,flat,0
+65,female,asymptomatic,150,225,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,114,0,1.0,flat,1
+40,male,typical,140,199,0,normal,178,1,1.4,upsloping,0
+71,female,atypical,160,302,0,normal,162,0,0.4,upsloping,0
+59,male,non-anginal,150,212,1,normal,157,0,1.6,upsloping,0
+61,female,asymptomatic,130,330,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,169,0,0.0,upsloping,1
+58,male,non-anginal,112,230,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,165,0,2.5,flat,1
+51,male,non-anginal,110,175,0,normal,123,0,0.6,upsloping,0
+50,male,asymptomatic,150,243,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,128,0,2.6,flat,1
+65,female,non-anginal,140,417,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,157,0,0.8,upsloping,0
+53,male,non-anginal,130,197,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,152,0,1.2,downsloping,0
+41,female,atypical,105,198,0,normal,168,0,0.0,upsloping,0
+65,male,asymptomatic,120,177,0,normal,140,0,0.4,upsloping,0
+44,male,asymptomatic,112,290,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,153,0,0.0,upsloping,1
+44,male,atypical,130,219,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,188,0,0.0,upsloping,0
+60,male,asymptomatic,130,253,0,normal,144,1,1.4,upsloping,1
+54,male,asymptomatic,124,266,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,109,1,2.2,flat,1
+50,male,non-anginal,140,233,0,normal,163,0,0.6,flat,1
+41,male,asymptomatic,110,172,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,158,0,0.0,upsloping,1
+54,male,non-anginal,125,273,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,152,0,0.5,downsloping,0
+51,male,typical,125,213,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,125,1,1.4,upsloping,0
+51,female,asymptomatic,130,305,0,normal,142,1,1.2,flat,1
+46,female,non-anginal,142,177,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,160,1,1.4,downsloping,0
+58,male,asymptomatic,128,216,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,131,1,2.2,flat,1
+54,female,non-anginal,135,304,1,normal,170,0,0.0,upsloping,0
+54,male,asymptomatic,120,188,0,normal,113,0,1.4,flat,1
+60,male,asymptomatic,145,282,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,142,1,2.8,flat,1
+60,male,non-anginal,140,185,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,155,0,3.0,flat,1
+54,male,non-anginal,150,232,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,165,0,1.6,upsloping,0
+59,male,asymptomatic,170,326,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,140,1,3.4,downsloping,1
+46,male,non-anginal,150,231,0,normal,147,0,3.6,flat,1
+65,female,non-anginal,155,269,0,normal,148,0,0.8,upsloping,0
+67,male,asymptomatic,125,254,1,normal,163,0,0.2,flat,1
+62,male,asymptomatic,120,267,0,normal,99,1,1.8,flat,1
+65,male,asymptomatic,110,248,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,158,0,0.6,upsloping,1
+44,male,asymptomatic,110,197,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,177,0,0.0,upsloping,1
+65,female,non-anginal,160,360,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,151,0,0.8,upsloping,0
+60,male,asymptomatic,125,258,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,141,1,2.8,flat,1
+51,female,non-anginal,140,308,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,142,0,1.5,upsloping,0
+48,male,atypical,130,245,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,180,0,0.2,flat,0
+58,male,asymptomatic,150,270,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,111,1,0.8,upsloping,1
+45,male,asymptomatic,104,208,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,148,1,3.0,flat,0
+53,female,asymptomatic,130,264,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,143,0,0.4,flat,0
+39,male,non-anginal,140,321,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,182,0,0.0,upsloping,0
+68,male,non-anginal,180,274,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,150,1,1.6,flat,1
+52,male,atypical,120,325,0,normal,172,0,0.2,upsloping,0
+44,male,non-anginal,140,235,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,180,0,0.0,upsloping,0
+47,male,non-anginal,138,257,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,156,0,0.0,upsloping,0
+53,female,non-anginal,128,216,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,115,0,0.0,upsloping,0
+53,female,asymptomatic,138,234,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,160,0,0.0,upsloping,0
+51,female,non-anginal,130,256,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,149,0,0.5,upsloping,0
+66,male,asymptomatic,120,302,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,151,0,0.4,flat,0
+62,female,asymptomatic,160,164,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,145,0,6.2,downsloping,1
+62,male,non-anginal,130,231,0,normal,146,0,1.8,flat,0
+44,female,non-anginal,108,141,0,normal,175,0,0.6,flat,0
+63,female,non-anginal,135,252,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,172,0,0.0,upsloping,0
+52,male,asymptomatic,128,255,0,normal,161,1,0.0,upsloping,1
+59,male,asymptomatic,110,239,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,142,1,1.2,flat,1
+60,female,asymptomatic,150,258,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,157,0,2.6,flat,1
+52,male,atypical,134,201,0,normal,158,0,0.8,upsloping,0
+48,male,asymptomatic,122,222,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,186,0,0.0,upsloping,0
+45,male,asymptomatic,115,260,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,185,0,0.0,upsloping,0
+34,male,typical,118,182,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,174,0,0.0,upsloping,0
+57,female,asymptomatic,128,303,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,159,0,0.0,upsloping,0
+71,female,non-anginal,110,265,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,130,0,0.0,upsloping,0
+49,male,non-anginal,120,188,0,normal,139,0,2.0,flat,1
+54,male,atypical,108,309,0,normal,156,0,0.0,upsloping,0
+59,male,asymptomatic,140,177,0,normal,162,1,0.0,upsloping,1
+57,male,non-anginal,128,229,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,150,0,0.4,flat,1
+61,male,asymptomatic,120,260,0,normal,140,1,3.6,flat,1
+39,male,asymptomatic,118,219,0,normal,140,0,1.2,flat,1
+61,female,asymptomatic,145,307,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,146,1,1.0,flat,1
+56,male,asymptomatic,125,249,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,144,1,1.2,flat,1
+52,male,typical,118,186,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,190,0,0.0,flat,0
+43,female,asymptomatic,132,341,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,136,1,3.0,flat,1
+62,female,non-anginal,130,263,0,normal,97,0,1.2,flat,1
+41,male,atypical,135,203,0,normal,132,0,0.0,flat,0
+58,male,non-anginal,140,211,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,165,0,0.0,upsloping,0
+35,female,asymptomatic,138,183,0,normal,182,0,1.4,upsloping,0
+63,male,asymptomatic,130,330,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,132,1,1.8,upsloping,1
+65,male,asymptomatic,135,254,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,127,0,2.8,flat,1
+48,male,asymptomatic,130,256,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,150,1,0.0,upsloping,1
+63,female,asymptomatic,150,407,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,154,0,4.0,flat,1
+51,male,non-anginal,100,222,0,normal,143,1,1.2,flat,0
+55,male,asymptomatic,140,217,0,normal,111,1,5.6,downsloping,1
+65,male,typical,138,282,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,174,0,1.4,flat,1
+45,female,atypical,130,234,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,175,0,0.6,flat,0
+56,female,asymptomatic,200,288,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,133,1,4.0,downsloping,1
+54,male,asymptomatic,110,239,0,normal,126,1,2.8,flat,1
+44,male,atypical,120,220,0,normal,170,0,0.0,upsloping,0
+62,female,asymptomatic,124,209,0,normal,163,0,0.0,upsloping,0
+54,male,non-anginal,120,258,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,147,0,0.4,flat,0
+51,male,non-anginal,94,227,0,normal,154,1,0.0,upsloping,0
+29,male,atypical,130,204,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,202,0,0.0,upsloping,0
+51,male,asymptomatic,140,261,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,186,1,0.0,upsloping,0
+43,female,non-anginal,122,213,0,normal,165,0,0.2,flat,0
+55,female,atypical,135,250,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,161,0,1.4,flat,0
+70,male,asymptomatic,145,174,0,normal,125,1,2.6,downsloping,1
+62,male,atypical,120,281,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,103,0,1.4,flat,1
+35,male,asymptomatic,120,198,0,normal,130,1,1.6,flat,1
+51,male,non-anginal,125,245,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,166,0,2.4,flat,0
+59,male,atypical,140,221,0,normal,164,1,0.0,upsloping,0
+59,male,typical,170,288,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,159,0,0.2,flat,1
+52,male,atypical,128,205,1,normal,184,0,0.0,upsloping,0
+64,male,non-anginal,125,309,0,normal,131,1,1.8,flat,1
+58,male,non-anginal,105,240,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,154,1,0.6,flat,0
+47,male,non-anginal,108,243,0,normal,152,0,0.0,upsloping,1
+57,male,asymptomatic,165,289,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,124,0,1.0,flat,1
+41,male,non-anginal,112,250,0,normal,179,0,0.0,upsloping,0
+45,male,atypical,128,308,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,170,0,0.0,upsloping,0
+60,female,non-anginal,102,318,0,normal,160,0,0.0,upsloping,0
+52,male,typical,152,298,1,normal,178,0,1.2,flat,0
+42,female,asymptomatic,102,265,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,122,0,0.6,flat,0
+67,female,non-anginal,115,564,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,160,0,1.6,flat,0
+55,male,asymptomatic,160,289,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,145,1,0.8,flat,1
+64,male,asymptomatic,120,246,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,96,1,2.2,downsloping,1
+70,male,asymptomatic,130,322,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,109,0,2.4,flat,1
+51,male,asymptomatic,140,299,0,normal,173,1,1.6,upsloping,1
+58,male,asymptomatic,125,300,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,171,0,0.0,upsloping,1
+60,male,asymptomatic,140,293,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,170,0,1.2,flat,1
+68,male,non-anginal,118,277,0,normal,151,0,1.0,upsloping,0
+46,male,atypical,101,197,1,normal,156,0,0.0,upsloping,0
+77,male,asymptomatic,125,304,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,162,1,0.0,upsloping,1
+54,female,non-anginal,110,214,0,normal,158,0,1.6,flat,0
+58,female,asymptomatic,100,248,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,122,0,1.0,flat,0
+48,male,non-anginal,124,255,1,normal,175,0,0.0,upsloping,0
+57,male,asymptomatic,132,207,0,normal,168,1,0.0,upsloping,0
+52,male,non-anginal,138,223,0,normal,169,0,0.0,upsloping,0
+54,female,atypical,132,288,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,159,1,0.0,upsloping,0
+35,male,asymptomatic,126,282,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,156,1,0.0,upsloping,1
+45,female,atypical,112,160,0,normal,138,0,0.0,flat,0
+70,male,non-anginal,160,269,0,normal,112,1,2.9,flat,1
+53,male,asymptomatic,142,226,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,111,1,0.0,upsloping,0
+59,female,asymptomatic,174,249,0,normal,143,1,0.0,flat,1
+62,female,asymptomatic,140,394,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,157,0,1.2,flat,0
+64,male,asymptomatic,145,212,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,132,0,2.0,flat,1
+57,male,asymptomatic,152,274,0,normal,88,1,1.2,flat,1
+52,male,asymptomatic,108,233,1,normal,147,0,0.1,upsloping,0
+56,male,asymptomatic,132,184,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,105,1,2.1,flat,1
+43,male,non-anginal,130,315,0,normal,162,0,1.9,upsloping,0
+53,male,non-anginal,130,246,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,173,0,0.0,upsloping,0
+48,male,asymptomatic,124,274,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,166,0,0.5,flat,1
+56,female,asymptomatic,134,409,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,150,1,1.9,flat,1
+42,male,typical,148,244,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,178,0,0.8,upsloping,0
+59,male,typical,178,270,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,145,0,4.2,downsloping,0
+60,female,asymptomatic,158,305,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,161,0,0.0,upsloping,1
+63,female,atypical,140,195,0,normal,179,0,0.0,upsloping,0
+42,male,non-anginal,120,240,1,normal,194,0,0.8,downsloping,0
+66,male,atypical,160,246,0,normal,120,1,0.0,flat,1
+54,male,atypical,192,283,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,195,0,0.0,upsloping,1
+69,male,non-anginal,140,254,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,146,0,2.0,flat,1
+50,male,non-anginal,129,196,0,normal,163,0,0.0,upsloping,0
+51,male,asymptomatic,140,298,0,normal,122,1,4.2,flat,1
+43,male,asymptomatic,132,247,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,143,1,0.1,flat,1
+62,female,asymptomatic,138,294,1,normal,106,0,1.9,flat,1
+68,female,non-anginal,120,211,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,115,0,1.5,flat,0
+67,male,asymptomatic,100,299,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,125,1,0.9,flat,1
+69,male,typical,160,234,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,131,0,0.1,flat,0
+45,female,asymptomatic,138,236,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,152,1,0.2,flat,0
+50,female,atypical,120,244,0,normal,162,0,1.1,upsloping,0
+59,male,typical,160,273,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,125,0,0.0,upsloping,1
+50,female,asymptomatic,110,254,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,159,0,0.0,upsloping,0
+64,female,asymptomatic,180,325,0,normal,154,1,0.0,upsloping,0
+57,male,non-anginal,150,126,1,normal,173,0,0.2,upsloping,0
+64,female,non-anginal,140,313,0,normal,133,0,0.2,upsloping,0
+43,male,asymptomatic,110,211,0,normal,161,0,0.0,upsloping,0
+45,male,asymptomatic,142,309,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,147,1,0.0,flat,1
+58,male,asymptomatic,128,259,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,130,1,3.0,flat,1
+50,male,asymptomatic,144,200,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,126,1,0.9,flat,1
+55,male,atypical,130,262,0,normal,155,0,0.0,upsloping,0
+62,female,asymptomatic,150,244,0,normal,154,1,1.4,flat,1
+37,female,non-anginal,120,215,0,normal,170,0,0.0,upsloping,0
+38,male,typical,120,231,0,normal,182,1,3.8,flat,1
+41,male,non-anginal,130,214,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,168,0,2.0,flat,0
+66,female,asymptomatic,178,228,1,normal,165,1,1.0,flat,1
+52,male,asymptomatic,112,230,0,normal,160,0,0.0,upsloping,1
+56,male,typical,120,193,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,162,0,1.9,flat,0
+46,female,atypical,105,204,0,normal,172,0,0.0,upsloping,0
+46,female,asymptomatic,138,243,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,152,1,0.0,flat,0
+64,female,asymptomatic,130,303,0,normal,122,0,2.0,flat,0
+59,male,asymptomatic,138,271,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,182,0,0.0,upsloping,0
+41,female,non-anginal,112,268,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,172,1,0.0,upsloping,0
+54,female,non-anginal,108,267,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,167,0,0.0,upsloping,0
+39,female,non-anginal,94,199,0,normal,179,0,0.0,upsloping,0
+53,male,asymptomatic,123,282,0,normal,95,1,2.0,flat,1
+63,female,asymptomatic,108,269,0,normal,169,1,1.8,flat,1
+34,female,atypical,118,210,0,normal,192,0,0.7,upsloping,0
+47,male,asymptomatic,112,204,0,normal,143,0,0.1,upsloping,0
+67,female,non-anginal,152,277,0,normal,172,0,0.0,upsloping,0
+54,male,asymptomatic,110,206,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,108,1,0.0,flat,1
+66,male,asymptomatic,112,212,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,132,1,0.1,upsloping,1
+52,female,non-anginal,136,196,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,169,0,0.1,flat,0
+55,female,asymptomatic,180,327,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),117,1,3.4,flat,1
+49,male,non-anginal,118,149,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,126,0,0.8,upsloping,1
+74,female,atypical,120,269,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,121,1,0.2,upsloping,0
+54,female,non-anginal,160,201,0,normal,163,0,0.0,upsloping,0
+54,male,asymptomatic,122,286,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,116,1,3.2,flat,1
+56,male,asymptomatic,130,283,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,103,1,1.6,downsloping,1
+46,male,asymptomatic,120,249,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,144,0,0.8,upsloping,1
+49,female,atypical,134,271,0,normal,162,0,0.0,flat,0
+42,male,atypical,120,295,0,normal,162,0,0.0,upsloping,0
+41,male,atypical,110,235,0,normal,153,0,0.0,upsloping,0
+41,female,atypical,126,306,0,normal,163,0,0.0,upsloping,0
+49,female,asymptomatic,130,269,0,normal,163,0,0.0,upsloping,0
+61,male,typical,134,234,0,normal,145,0,2.6,flat,1
+60,female,non-anginal,120,178,1,normal,96,0,0.0,upsloping,0
+67,male,asymptomatic,120,237,0,normal,71,0,1.0,flat,1
+58,male,asymptomatic,100,234,0,normal,156,0,0.1,upsloping,1
+47,male,asymptomatic,110,275,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,118,1,1.0,flat,1
+52,male,asymptomatic,125,212,0,normal,168,0,1.0,upsloping,1
+62,male,atypical,128,208,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,140,0,0.0,upsloping,0
+57,male,asymptomatic,110,201,0,normal,126,1,1.5,flat,0
+58,male,asymptomatic,146,218,0,normal,105,0,2.0,flat,1
+64,male,asymptomatic,128,263,0,normal,105,1,0.2,flat,0
+51,female,non-anginal,120,295,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,157,0,0.6,upsloping,0
+43,male,asymptomatic,115,303,0,normal,181,0,1.2,flat,0
+42,female,non-anginal,120,209,0,normal,173,0,0.0,flat,0
+67,female,asymptomatic,106,223,0,normal,142,0,0.3,upsloping,0
+76,female,non-anginal,140,197,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),116,0,1.1,flat,0
+70,male,atypical,156,245,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,143,0,0.0,upsloping,0
+57,male,atypical,124,261,0,normal,141,0,0.3,upsloping,1
+44,female,non-anginal,118,242,0,normal,149,0,0.3,flat,0
+58,female,atypical,136,319,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,152,0,0.0,upsloping,1
+60,female,typical,150,240,0,normal,171,0,0.9,upsloping,0
+44,male,non-anginal,120,226,0,normal,169,0,0.0,upsloping,0
+61,male,asymptomatic,138,166,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,125,1,3.6,flat,1
+42,male,asymptomatic,136,315,0,normal,125,1,1.8,flat,1
+52,male,asymptomatic,128,204,1,normal,156,1,1.0,flat,1
+59,male,non-anginal,126,218,1,normal,134,0,2.2,flat,1
+40,male,asymptomatic,152,223,0,normal,181,0,0.0,upsloping,1
+42,male,non-anginal,130,180,0,normal,150,0,0.0,upsloping,0
+61,male,asymptomatic,140,207,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,138,1,1.9,upsloping,1
+66,male,asymptomatic,160,228,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,138,0,2.3,upsloping,0
+46,male,asymptomatic,140,311,0,normal,120,1,1.8,flat,1
+71,female,asymptomatic,112,149,0,normal,125,0,1.6,flat,0
+59,male,typical,134,204,0,normal,162,0,0.8,upsloping,1
+64,male,typical,170,227,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,155,0,0.6,flat,0
+66,female,non-anginal,146,278,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,152,0,0.0,flat,0
+39,female,non-anginal,138,220,0,normal,152,0,0.0,flat,0
+57,male,atypical,154,232,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,164,0,0.0,upsloping,1
+58,female,asymptomatic,130,197,0,normal,131,0,0.6,flat,0
+57,male,asymptomatic,110,335,0,normal,143,1,3.0,flat,1
+47,male,non-anginal,130,253,0,normal,179,0,0.0,upsloping,0
+55,female,asymptomatic,128,205,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),130,1,2.0,flat,1
+35,male,atypical,122,192,0,normal,174,0,0.0,upsloping,0
+61,male,asymptomatic,148,203,0,normal,161,0,0.0,upsloping,1
+58,male,asymptomatic,114,318,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),140,0,4.4,downsloping,1
+58,female,asymptomatic,170,225,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,146,1,2.8,flat,1
+58,male,atypical,125,220,0,normal,144,0,0.4,flat,0
+56,male,atypical,130,221,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,163,0,0.0,upsloping,0
+56,male,atypical,120,240,0,normal,169,0,0.0,downsloping,0
+67,male,non-anginal,152,212,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,150,0,0.8,flat,1
+55,female,atypical,132,342,0,normal,166,0,1.2,upsloping,0
+44,male,asymptomatic,120,169,0,normal,144,1,2.8,downsloping,1
+63,male,asymptomatic,140,187,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,144,1,4.0,upsloping,1
+63,female,asymptomatic,124,197,0,normal,136,1,0.0,flat,1
+41,male,atypical,120,157,0,normal,182,0,0.0,upsloping,0
+59,male,asymptomatic,164,176,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,90,0,1.0,flat,1
+57,female,asymptomatic,140,241,0,normal,123,1,0.2,flat,1
+45,male,typical,110,264,0,normal,132,0,1.2,flat,1
+68,male,asymptomatic,144,193,1,normal,141,0,3.4,flat,1
+57,male,asymptomatic,130,131,0,normal,115,1,1.2,flat,1
+57,female,atypical,130,236,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,174,0,0.0,flat,1
+38,male,non-anginal,138,175,0,normal,173,0,0.0,upsloping,0
+60,female,0,146,226,0,normal,112,0,1.5663127451724421,flat,0
+64,female,typical,154,292,0,normal,162,0,0.7106508103164881,downsloping,0
+58,male,atypical,141,211,1,normal,163,0,0.25966383054827524,0,0
+53,male,non-anginal,116,172,0,normal,132,0,1.545966163854993,flat,0
+62,female,atypical,140,400,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,157,0,1.0940864476963088,flat,0
+51,male,0,125,213,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,125,1,1.4,0,0
+49,female,non-anginal,131,306,0,normal,170,0,0.0,0,0
+58,female,0,150,237,0,normal,169,0,1.1129509204584425,0,0
+52,female,non-anginal,130,262,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,144,0,0.42285500217973,upsloping,0
+53,female,non-anginal,120,327,0,normal,172,0,0.16500901458081277,0,0
+50,female,atypical,130,256,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,149,0,0.4910841716647178,flat,0
+51,female,non-anginal,126,214,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,120,0,0.72329024777942,downsloping,0
+53,female,atypical,138,235,0,normal,160,0,0.3129950097964908,0,0
+51,female,atypical,130,256,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,149,0,0.5,flat,0
+58,male,atypical,125,220,0,normal,144,0,0.44841290819568913,flat,0
+52,male,atypical,134,201,0,normal,158,0,0.8,downsloping,0
+51,female,atypical,128,256,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,148,0,0.488263634318934,upsloping,0
+51,male,atypical,95,226,0,normal,151,1,0.22644853000965526,0,0
+58,male,atypical,105,240,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,154,1,0.6,flat,0
+42,female,atypical,114,265,0,normal,119,0,0.1797853020163372,upsloping,0
+67,female,atypical,115,564,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,160,0,1.6,flat,0
+44,female,asymptomatic,101,262,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,122,0,0.657470283248763,flat,0
+57,male,non-anginal,135,208,0,normal,166,0,0.0,downsloping,0
+45,female,atypical,112,160,0,normal,138,0,0.0,flat,0
+59,male,non-anginal,178,270,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,145,0,4.2,downsloping,0
+37,male,atypical,129,249,0,normal,187,0,3.3262144843965586,flat,0
+56,female,atypical,126,214,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,115,0,0.32198902332908474,upsloping,0
+64,female,asymptomatic,180,325,0,normal,154,1,0.0,flat,0
+56,female,atypical,140,310,0,normal,138,0,0.9548926078673912,0,0
+49,female,atypical,109,267,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,168,0,0.0,0,0
+43,female,non-anginal,117,241,0,normal,149,0,0.2820400327373335,downsloping,0
+58,male,atypical,125,219,0,normal,143,0,0.38946553470212697,downsloping,0
+62,male,atypical,128,259,0,normal,106,0,0.14321580505250686,upsloping,0
+76,female,atypical,140,197,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),116,0,1.1,flat,0
+66,female,non-anginal,123,144,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),130,0,0.9201407449792828,upsloping,0
+59,male,asymptomatic,161,229,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,159,0,1.0484241429862473,upsloping,0
+54,female,non-anginal,132,202,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),136,0,0.20221701495567174,upsloping,0
+57,male,non-anginal,124,220,0,normal,142,0,0.32962989892906186,upsloping,0
+40,male,atypical,139,288,0,normal,171,0,0.0,upsloping,0
+44,male,atypical,125,283,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),107,0,0.0,upsloping,0
+55,male,atypical,147,195,0,normal,122,0,0.05364681276639864,upsloping,0
+49,female,atypical,120,284,0,normal,119,0,0.0,upsloping,0
+45,female,non-anginal,112,205,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),141,0,0.07441705230565623,0,0
+46,female,atypical,120,178,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),146,0,0.27906007574787073,flat,0
+54,male,asymptomatic,125,257,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),111,0,2.0758176244428324,flat,0
+49,female,atypical,120,284,0,normal,119,0,0.0,upsloping,0
+59,female,atypical,126,442,0,normal,142,0,0.407051261471008,upsloping,0
+51,female,asymptomatic,128,182,0,normal,141,0,0.9544989272788431,flat,0
+57,male,atypical,131,166,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),118,0,0.050092363721116834,upsloping,0
+34,male,atypical,120,245,0,normal,160,0,0.5898708475605439,flat,0
+52,female,asymptomatic,129,181,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),148,0,0.0,upsloping,0
+57,female,atypical,150,236,0,normal,133,0,0.4867421529594551,flat,0
+63,female,non-anginal,139,313,0,normal,131,0,0.27512096982515677,flat,0
+42,male,atypical,135,220,0,normal,121,0,0.0,upsloping,0
+42,female,asymptomatic,132,244,0,normal,150,0,0.0,flat,0
+56,male,asymptomatic,143,377,0,normal,134,0,0.5484276465786047,upsloping,0
+39,female,atypical,123,266,0,normal,139,0,0.0,upsloping,0
+39,female,asymptomatic,130,305,0,normal,140,0,0.0,upsloping,0
+33,male,asymptomatic,112,224,0,normal,180,0,0.0,upsloping,0
+54,female,asymptomatic,145,414,0,normal,163,0,0.39935470390780187,upsloping,0
+51,male,non-anginal,138,165,0,normal,114,0,0.0,upsloping,0
+55,male,atypical,147,119,0,normal,164,0,0.15371080286126182,upsloping,0
+54,male,atypical,110,276,0,normal,159,0,0.021801885877216876,flat,0
+50,female,atypical,139,307,0,normal,141,0,1.4918257661960115,upsloping,0
+53,male,asymptomatic,129,105,0,normal,137,0,0.0,upsloping,0
+53,female,asymptomatic,127,178,0,normal,98,0,0.0,flat,0
+53,female,atypical,131,263,0,normal,142,0,0.3533976089065036,upsloping,0
+52,female,asymptomatic,120,248,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),110,0,0.0,upsloping,0
+41,male,atypical,140,225,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),177,0,0.0,0,0
+51,male,asymptomatic,143,139,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),139,0,0.0,upsloping,0
+50,male,atypical,184,225,0,normal,102,0,0.0,upsloping,0
+47,female,asymptomatic,134,275,0,normal,133,0,0.11445849383416767,downsloping,0
+55,female,atypical,140,294,0,normal,152,0,1.2744310588308594,flat,0
+58,male,atypical,130,230,0,normal,149,0,0.1356232608110308,flat,0
+41,female,non-anginal,143,296,0,normal,133,0,0.45854552893077277,upsloping,0
+39,female,asymptomatic,108,271,0,normal,130,0,0.1145466186902076,flat,0
+49,female,atypical,120,170,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),156,0,0.0,upsloping,0
+53,female,atypical,109,168,0,normal,98,0,0.0,upsloping,0
+42,female,atypical,130,275,0,normal,145,0,0.07453737341880987,downsloping,0
+54,female,asymptomatic,123,267,0,normal,141,0,0.1578765867237889,flat,0
+52,male,atypical,141,227,0,normal,112,0,0.0,0,0
+55,male,asymptomatic,139,228,0,normal,109,0,0.46500841740541593,flat,0
+57,male,atypical,139,179,0,normal,159,0,0.0,upsloping,0
+51,female,atypical,138,317,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),160,0,0.41783743523072037,upsloping,0
+54,female,asymptomatic,133,227,0,normal,96,0,0.0,upsloping,0
+53,male,atypical,130,226,0,normal,150,0,0.0,upsloping,0
+54,female,atypical,154,311,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),132,0,0.0,upsloping,0
+52,female,asymptomatic,122,325,0,normal,112,1,1.0,flat,0
+44,male,asymptomatic,170,276,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),125,0,0.0,upsloping,0
+60,female,non-anginal,161,195,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),116,0,0.0,upsloping,0
+45,female,non-anginal,137,193,0,normal,111,0,0.06831066572101441,upsloping,0
+46,female,asymptomatic,128,297,0,normal,140,0,0.2910890030898814,flat,0
+45,male,asymptomatic,140,270,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),137,0,0.11056399538158156,upsloping,0
+59,female,non-anginal,130,306,0,normal,105,0,1.2965101436477986,flat,0
+44,female,non-anginal,110,249,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),146,0,0.0,upsloping,0
+40,female,atypical,154,152,0,normal,147,0,0.0,upsloping,0
+49,male,atypical,133,188,0,normal,106,0,0.0,upsloping,0
+55,female,non-anginal,129,275,0,normal,128,0,0.9184058195997596,upsloping,0
+54,female,atypical,120,217,0,normal,137,0,0.005184862773986776,upsloping,0
+49,female,non-anginal,113,191,0,normal,121,0,0.0,upsloping,0
+55,male,atypical,120,254,0,normal,136,0,0.0,upsloping,0
+52,male,atypical,120,194,0,normal,140,0,0.0,upsloping,0
+43,female,atypical,131,277,0,normal,165,0,0.0,flat,0
+41,male,asymptomatic,111,249,0,normal,142,0,0.0,upsloping,0
+53,male,atypical,140,320,0,normal,161,0,0.0,upsloping,0
+43,female,atypical,120,266,0,normal,118,0,0.0,upsloping,0
+60,male,atypical,120,174,0,normal,138,0,1.073816167187906,upsloping,0
+62,female,asymptomatic,127,296,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),118,0,0.8769482460361739,flat,0
+64,female,atypical,144,275,0,normal,152,0,0.3279738647048006,flat,0
+54,female,non-anginal,153,197,0,normal,118,0,0.33592366626263404,upsloping,0
+53,female,atypical,123,319,0,normal,156,0,0.294579071782714,upsloping,0
+45,male,atypical,120,229,0,normal,149,0,0.0,upsloping,0
+54,female,atypical,120,228,0,normal,139,0,0.0,upsloping,0
+51,female,non-anginal,155,297,0,normal,178,0,1.0324855419740102,flat,0
+56,male,atypical,177,211,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),104,0,0.0,upsloping,0
+57,female,asymptomatic,180,346,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),127,1,0.7689322124564615,flat,0
+53,female,atypical,130,253,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),153,0,0.1516327573366114,upsloping,0
+56,male,non-anginal,120,252,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,141,0,0.21483297087866218,flat,0
+50,female,non-anginal,113,191,0,normal,121,0,0.0,upsloping,0
+56,male,asymptomatic,128,166,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),140,0,0.0,upsloping,0
+52,female,asymptomatic,122,180,0,normal,134,0,0.4073143737296128,flat,0
+52,female,asymptomatic,130,263,0,normal,142,0,0.42084890176553813,flat,0
+56,male,asymptomatic,146,0,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),141,0,0.7944447100978471,upsloping,0
+60,male,atypical,130,0,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),128,0,0.19478615499281116,flat,0
+63,male,asymptomatic,152,0,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),153,0,0.8444959728041016,upsloping,0
+46,male,asymptomatic,88,0,0,normal,156,0,0.7248028943242963,downsloping,0
+59,male,non-anginal,116,0,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),125,0,-0.37980488430687753,upsloping,0
+40,male,atypical,105,0,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),174,0,-0.9201409798568583,upsloping,0
+70,male,atypical,156,0,0,normal,116,0,1.4008818666355454,flat,0
+41,male,asymptomatic,104,0,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),110,0,0.0,flat,0
+63,male,asymptomatic,117,218,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),89,0,0.3710263645660623,flat,0
+65,male,atypical,120,0,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),120,0,-0.45071897987854903,flat,0
+60,male,atypical,168,0,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),131,1,0.9017686478328082,flat,0
+61,male,asymptomatic,123,0,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),125,0,1.716760368790371,downsloping,0
+70,male,atypical,141,0,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),116,0,0.14880852859982308,upsloping,0
+70,male,atypical,136,0,0,normal,119,0,0.17491394726533388,upsloping,0
+60,male,asymptomatic,121,0,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),130,0,1.907833162834315,flat,0
+60,male,asymptomatic,154,0,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),129,0,1.5080872966617198,flat,0
+45,male,asymptomatic,114,0,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),109,0,0.0,upsloping,0
+58,male,asymptomatic,130,0,0,normal,122,0,0.06884999007653664,upsloping,0
+62,female,atypical,131,0,0,normal,130,0,0.1,upsloping,0
+65,male,atypical,120,0,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),120,0,-0.4491282365758883,upsloping,0
+51,female,asymptomatic,135,221,0,normal,139,0,0.05576477702688956,upsloping,0
+64,male,non-anginal,142,249,0,normal,135,0,0.46785115141018224,upsloping,0
+58,female,asymptomatic,132,454,1,normal,77,0,0.9812253419837417,downsloping,0
+49,male,asymptomatic,133,226,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),139,0,0.16342680057853853,upsloping,0
+60,male,asymptomatic,119,221,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),85,0,0.0,upsloping,0
+41,female,non-anginal,115,160,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),143,0,-0.036172940615664964,upsloping,0
+64,male,asymptomatic,142,0,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),156,0,1.9666074851468667,flat,0
+55,male,0,126,216,0,normal,126,0,1.09140019565015,0,0
+56,male,asymptomatic,145,163,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),145,0,0.0,upsloping,0
+57,male,atypical,132,277,0,normal,129,0,0.811027521593273,upsloping,0
+57,male,asymptomatic,110,197,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,99,0,0.06203096599914343,flat,0
+61,female,asymptomatic,134,295,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),120,1,0.5660372104940763,flat,0
+65,male,non-anginal,137,181,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),135,0,0.18413535523575092,upsloping,0
+62,male,atypical,120,220,0,normal,86,0,0.0,upsloping,0
+71,female,asymptomatic,153,311,0,normal,119,0,1.3846165999104771,downsloping,0
+54,male,atypical,132,203,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),137,0,0.18164018683731165,upsloping,0
+59,male,asymptomatic,140,273,0,normal,153,0,1.9058430117314398,flat,0
+46,male,asymptomatic,146,170,0,normal,131,0,1.0328800359130588,flat,0
+65,male,non-anginal,140,252,0,normal,134,0,0.3,upsloping,0
+62,male,asymptomatic,136,165,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),134,0,0.1649339460221323,upsloping,0
+57,male,asymptomatic,100,212,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),110,0,0.025741652747625354,upsloping,0
+57,male,asymptomatic,133,218,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),99,0,0.23663557699608906,flat,0
+57,male,atypical,130,260,0,normal,154,0,0.0,upsloping,0
+51,female,asymptomatic,117,258,0,normal,101,0,1.6926086421788016,flat,0
+59,male,non-anginal,130,151,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),138,0,0.10706523741207773,upsloping,0
+60,female,asymptomatic,140,390,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,149,0,0.8847963143784869,flat,0
+67,female,non-anginal,115,564,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,160,0,1.6,flat,0
+58,male,asymptomatic,129,251,0,normal,109,0,0.010170853681722825,flat,0
+51,female,non-anginal,120,295,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,157,0,0.6,upsloping,0
+46,male,atypical,101,197,1,normal,156,0,0.0,upsloping,0
+65,female,atypical,140,417,1,showing probable or definite left ventricular hypertrophy by Estes' criteria,157,0,0.8,flat,0
+51,female,non-anginal,140,308,0,normal,141,0,1.4134672005033277,upsloping,0
+42,female,atypical,114,238,0,normal,150,0,0.15031196517457776,flat,0
+54,female,atypical,135,304,1,normal,170,0,0.0,downsloping,0
+57,female,non-anginal,144,226,0,normal,111,0,0.8216941995648332,0,0
+54,male,non-anginal,150,232,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,165,0,1.6,upsloping,0
+57,male,asymptomatic,139,210,0,normal,165,0,0.0,0,0
+54,female,non-anginal,108,267,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,167,0,0.0,upsloping,0
+51,female,non-anginal,130,256,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,149,0,0.5,upsloping,0
+58,female,non-anginal,125,214,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,115,0,0.5453946038309831,flat,0
+42,male,non-anginal,120,240,1,normal,194,0,0.8,downsloping,0
+42,female,atypical,102,265,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,122,0,0.6,flat,0
+58,female,atypical,100,248,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,122,0,1.0,flat,0
+51,male,non-anginal,94,226,0,normal,152,1,0.15420042388069222,flat,0
+51,female,non-anginal,128,256,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,148,0,0.4811204176736003,flat,0
+53,female,asymptomatic,138,234,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,160,0,0.0,upsloping,0
+47,male,non-anginal,138,257,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,156,0,0.0,upsloping,0
+56,female,atypical,120,337,0,normal,172,0,0.0359146312457464,upsloping,0
+53,female,atypical,130,264,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,143,0,0.4,flat,0
+43,female,atypical,118,264,0,normal,172,0,0.0,upsloping,0
+45,male,atypical,121,260,0,normal,173,0,0.0,upsloping,0
+66,female,non-anginal,150,226,0,normal,114,0,2.6,downsloping,0
+63,female,atypical,140,408,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,157,0,0.9509036332911903,flat,0
+53,female,atypical,134,304,0,normal,170,0,0.0,upsloping,0
+57,female,non-anginal,150,236,0,normal,168,0,1.167222280963475,upsloping,0
+53,female,asymptomatic,130,264,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,143,0,0.4,flat,0
+55,female,atypical,120,334,0,normal,172,0,0.06885547292385158,downsloping,0
+48,female,non-anginal,134,256,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,153,0,0.19269831048278252,upsloping,0
+51,female,non-anginal,125,213,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,121,0,0.9542591365619055,upsloping,0
+53,female,asymptomatic,138,235,0,normal,160,0,0.408749483357088,upsloping,0
+51,female,non-anginal,130,256,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,149,0,0.5,upsloping,0
+54,male,non-anginal,120,258,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,147,0,0.4,flat,0
+51,male,non-anginal,98,223,0,normal,146,1,0.8314684304303273,flat,0
+40,female,asymptomatic,104,267,0,normal,125,0,0.3909980373280816,flat,0
+65,female,non-anginal,138,426,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,157,0,0.8506814785154342,flat,0
+45,female,atypical,101,197,0,normal,156,0,0.0,upsloping,0
+51,female,asymptomatic,100,255,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,122,0,0.8328215873137685,flat,0
+57,male,atypical,139,210,0,normal,165,0,0.0,upsloping,0
+39,male,non-anginal,125,245,0,normal,190,0,2.279524084769836,downsloping,0
+61,female,atypical,123,213,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,115,0,0.8647935865378222,downsloping,0
+58,female,atypical,140,310,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),136,0,0.08629594325000833,upsloping,0
+54,female,atypical,108,267,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,167,0,0.0,downsloping,0
+43,female,atypical,115,240,0,normal,150,0,0.21949432658989207,upsloping,0
+62,male,asymptomatic,127,262,0,having ST-T wave abnormality (T wave inversions and/or ST elevation or depression of > 0.05 mV),105,1,0.5575312423829036,flat,0
+48,female,atypical,120,295,0,normal,158,0,0.4499901304703372,upsloping,0
+65,male,atypical,164,227,0,showing probable or definite left ventricular hypertrophy by Estes' criteria,145,0,1.5869248209846467,flat,0
+58,female,atypical,130,197,0,normal,131,0,0.6,flat,0
+58,male,non-anginal,125,220,0,normal,144,0,0.4,flat,0
